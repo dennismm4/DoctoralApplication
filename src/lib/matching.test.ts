@@ -44,7 +44,7 @@ describe('manual verification checklist', () => {
   })
   it('confirming a fact with an official URL promotes the record', () => {
     const patched = applyManualChecks(unverified, [check('ethiopian', 'yes'), check('entry', 'yes')])
-    expect(assess(patched, NOW).verdict).toBe('verified')
+    expect(assess(patched, NOW, { entryMet: true }).verdict).toBe('verified')
     expect(patched.evidence.at(-1)?.addedBy).toBe('applicant')
   })
   it('confirming a shortfall moves it to the archive', () => {

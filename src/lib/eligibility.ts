@@ -8,8 +8,8 @@ export const STALE_DAYS = 120
 /* ---------------- Dates ---------------- */
 
 /**
- * Parse a deadline. Date-only strings ("2026-12-04") mean the end of that day in UK time
- * (GMT in winter, BST between the last Sundays of March and October).
+ * Parse a deadline. Date-only strings retain the legacy UK end-of-day convention.
+ * International records should use an explicit ISO timestamp with their local timezone offset.
  */
 export function parseDeadline(value: string | null | undefined): Date | null {
   if (!value) return null
@@ -102,7 +102,6 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
     add('block', cat, text)
     if (cat === 'eligibility' || cat === 'academic') notEligible = true
   }
-  if (op.country.trim().toLowerCase() !== 'united kingdom') block('eligibility', `Not a UK institution (${op.country}).`)
   if (op.eligibility.restrictedTo) block('eligibility', `Restricted to: ${op.eligibility.restrictedTo}.`)
   if (opts.entryMet === false) block('academic', 'You recorded that you do not meet the academic entry requirements.')
 

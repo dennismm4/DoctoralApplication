@@ -104,6 +104,8 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
   }
   if (op.eligibility.restrictedTo) block('eligibility', `Restricted to: ${op.eligibility.restrictedTo}.`)
   if (opts.entryMet === false) block('academic', 'You recorded that you do not meet the academic entry requirements.')
+  else if (opts.entryMet === true) add('ok', 'academic', 'You confirmed that you meet the academic entry requirements.')
+  else add('warn', 'academic', 'Your academic entry eligibility has not yet been confirmed against the university\'s requirements for Ethiopia.')
 
   const intl = evidenced(op.eligibility.international, op, 'eligibility.international')
   const eth = evidenced(op.eligibility.ethiopian, op, 'eligibility.ethiopian')

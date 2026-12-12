@@ -16,7 +16,7 @@ export default function Find() {
   return (
     <>
       <PageHeader eyebrow="Primary results" title="Verified fully funded PhDs" actions={<Link to="/review" className="text-sm text-forest hover:underline">Review queue ({review.length}) →</Link>}>
-        Only opportunities where official evidence confirms <strong>all</strong> of these: open to Ethiopian applicants, international tuition paid in full, a stated living stipend and duration, and an open deadline. A high research match never compensates for a funding gap.
+        Only opportunities where official evidence confirms <strong>all</strong> funding and nationality gates, the deadline is open, and you have confirmed that you meet the university's academic entry requirements for Ethiopia. A high research match never compensates for a funding or eligibility gap.
       </PageHeader>
 
       <FilterPanel items={primary} f={f} set={setF} />

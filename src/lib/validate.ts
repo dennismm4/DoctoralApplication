@@ -58,7 +58,7 @@ export function validateOpportunity(raw: unknown): string[] {
   if (t?.coverage === 'full-international' && t.internationalFeeCoveredInFull !== 'yes')
     e('coverage "full-international" requires internationalFeeCoveredInFull = "yes"')
   const s = o.stipend
-  if (!s || !TRI.includes(s.provided) || !(s.amount === null || (typeof s.amount === 'number' && s.amount > 0)) || s.currency !== 'GBP') e('stipend block invalid')
+  if (!s || !TRI.includes(s.provided) || !(s.amount === null || (typeof s.amount === 'number' && s.amount > 0)) || !isStr(s.currency) || !/^[A-Z]{3}$/.test(s.currency)) e('stipend block invalid')
   if (s?.provided !== 'yes' && s?.amount != null) e('stipend amount given but provided != "yes"')
   if (!(o.durationYears === null || (typeof o.durationYears === 'number' && o.durationYears > 0 && o.durationYears <= 8))) e('durationYears must be null or 0–8')
   const x = o.extraCosts

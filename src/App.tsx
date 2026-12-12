@@ -82,7 +82,7 @@ function Shell() {
           <Mark />
           <div>
             <div className="font-serif text-lg leading-none text-white">Doctoral Compass</div>
-            <div className="mt-1 font-mono text-[10px] tracking-widest text-white/50 uppercase">UK · Fully funded</div>
+            <div className="mt-1 font-mono text-[10px] tracking-widest text-white/50 uppercase">Europe first · Fully funded</div>
           </div>
         </div>
         {nav}

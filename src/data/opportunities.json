@@ -848,5 +848,188 @@
     ],
     "verificationNotes": "Eligibility, stipend and international fee arrangements are all on pages not yet reviewed.",
     "confidence": "low"
+  },
+  {
+    "recordType": "researched",
+    "selectionCriteria": [
+      {
+        "text": "Master’s degree in a relevant, preferably multidisciplinary field such as law, political science, climate and energy studies, governance, planning, institutional and/or organisational studies; plus a degree or course related to sustainability or environmental management/policy.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1"
+      }
+    ],
+    "department": "International Institute for Industrial Environmental Economics (IIIEE)",
+    "programme": "Third-cycle doctoral studies",
+    "researchGroup": "International Institute for Industrial Environmental Economics (IIIEE)",
+    "supervisors": [
+      {
+        "name": "Carl Dalhammar",
+        "url": "https://www.iiiee.lu.se/"
+      }
+    ],
+    "allowances": [
+      "Full-time salaried doctoral employment",
+      "Employee benefits",
+      "No tuition fees for PhD studies"
+    ],
+    "extraCosts": {
+      "visa": "unknown",
+      "immigrationHealthSurcharge": "unknown",
+      "travel": "unknown",
+      "relocation": "unknown",
+      "dependants": "unknown",
+      "note": "The vacancy does not state whether visa, relocation, travel or dependant costs are covered. Lund University states residence-permit arrangements follow acceptance."
+    },
+    "startNote": "As soon as possible; first day of employment by agreement.",
+    "minimumDegree": "Master’s degree in a relevant multidisciplinary field, with a degree or completed course related to sustainability or environmental management/policy.",
+    "english": {
+      "requirement": "Very good knowledge of English, spoken and written; no specific test score stated in the vacancy.",
+      "tests": []
+    },
+    "requiredDocuments": [
+      "CV",
+      "Cover letter",
+      "Proposed research plan (maximum 3 pages)",
+      "Relevant Master’s thesis or degree project",
+      "Degree certificates and study certificates/transcripts"
+    ],
+    "proposalRequired": "yes",
+    "supervisorContactRequired": "unknown",
+    "separateScholarshipApplication": "unknown",
+    "selectionStages": [
+      "Submit application in English through Varbi, including CV, cover letter, research plan (maximum 3 pages), relevant thesis and degree/study certificates."
+    ],
+    "competitionNote": "One position available.",
+    "firstListed": "2026-12-04",
+    "discrepancies": [],
+    "outstanding": [
+      "Ask the contact person whether an MSc in Project Management, alongside a BSc in Economics, meets the specific subject requirement for this doctoral project.",
+      "Confirm whether Mahlet's degree includes a completed course related to sustainability or environmental management/policy; this is explicitly required.",
+      "Confirm that Ethiopian nationals are eligible for this advertised employment and clarify any work/residence-permit process.",
+      "Request the current doctoral-student salary amount or salary scale for this position.",
+      "Confirm whether any additional English-language certificate is required."
+    ],
+    "durationNote": "Four years of full-time doctoral study; the vacancy states full-time fixed-term employment. Employment may be extended for teaching or other departmental duties.",
+    "country": "Sweden",
+    "id": "lund-circular-economy-policy-2027",
+    "title": "Doctoral student in product policies and circular economy",
+    "university": "Lund University",
+    "subjects": [
+      "Environmental Policy",
+      "Circular Economy",
+      "Governance",
+      "Management",
+      "Sustainability",
+      "Organisational Studies"
+    ],
+    "themes": [
+      "circular economy",
+      "sustainability policy",
+      "environmental management",
+      "governance",
+      "organisational sustainability",
+      "resource efficiency",
+      "product policy"
+    ],
+    "programmeUrl": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+    "fundingUrl": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies",
+    "scholarshipName": "Salaried doctoral student employment",
+    "fundingProvider": "Lund University",
+    "fundingModel": "studentship",
+    "eligibility": {
+      "international": "unknown",
+      "ethiopian": "unknown",
+      "restrictedTo": null,
+      "note": "The vacancy does not explicitly state nationality eligibility. Lund welcomes applicants with diverse backgrounds, but this is not sufficient evidence to confirm Ethiopian eligibility."
+    },
+    "tuition": {
+      "coverage": "full-international",
+      "internationalFeeCoveredInFull": "yes",
+      "note": "Lund University states there are no tuition fees for PhD studies. This applies to doctoral studies rather than ordinary fee-paying Master's programmes."
+    },
+    "stipend": {
+      "provided": "yes",
+      "amount": null,
+      "currency": "SEK",
+      "frequency": "per month",
+      "rateYear": null,
+      "note": "The vacancy confirms a monthly salary for full-time employment but does not publish the amount. Lund states doctoral-student salaries are set by faculty and progress by salary steps."
+    },
+    "durationYears": 4,
+    "deadline": {
+      "date": "2026-12-25T23:59:00+01:00",
+      "type": "admissions",
+      "timezone": "Europe/Stockholm",
+      "note": "Application closes 25 December 2026. The recruitment page does not specify a clock time; date is represented as end of local day.",
+      "steps": []
+    },
+    "startDate": null,
+    "entryRequirements": "A relevant, preferably multidisciplinary Master's degree (examples include law, political science, climate and energy studies, governance, planning, institutional and/or organisational studies) and a degree or course related to sustainability or environmental management/policy. Very good spoken and written English is required.",
+    "lastVerified": "2026-12-12T00:00:00+03:00",
+    "sources": [
+      {
+        "label": "Lund University Varbi — Doctoral student in product policies and circular economy",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1"
+      },
+      {
+        "label": "Lund University — Doctoral studies (no tuition fees; salaried doctoral positions)",
+        "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies"
+      },
+      {
+        "label": "Lund University Staff Pages — Terms of employment for doctoral students",
+        "url": "https://www.staff.lu.se/research-and-education/research-support/doctoral-education/terms-employment-doctoral-students"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "tuition",
+        "claim": "There are no tuition fees for PhD studies at Lund University.",
+        "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "stipend",
+        "claim": "The advertised doctoral position is full-time employment and salary is paid monthly.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "duration",
+        "claim": "Third-cycle studies are full-time for four years; this position is fixed-term full-time employment.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "deadline",
+        "claim": "Last application date is 25 December 2026.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "entry",
+        "claim": "Specific admission requirement is a relevant Master's degree and a degree or course related to sustainability or environmental management/policy.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "english",
+        "claim": "Very good knowledge of English, spoken and written, is required.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      }
+    ],
+    "verificationNotes": "This is a genuine full-time salaried doctoral employment position, with no tuition fees for Swedish PhD studies and a four-year doctoral structure. It is retained in the review queue rather than marked verified because the vacancy does not explicitly confirm international or Ethiopian eligibility, does not publish the salary amount, and Mahlet's MSc Project Management must be assessed against the specific subject requirement. A completed sustainability/environmental management or policy course is explicitly required. Do not treat it as an eligible match until these points are confirmed.",
+    "confidence": "medium"
   }
 ]

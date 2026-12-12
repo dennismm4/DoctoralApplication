@@ -88,7 +88,7 @@ export interface AssessOptions {
  *   3. expired       — the deadline has passed
  *   4. insufficient  — two or more core facts lack official evidence, or no official source at all
  *   5. potential     — one or more facts still need confirming (or a discrepancy / stale verification)
- *   6. verified      — every gate fact confirmed by official evidence
+ *   6. verified      — every award gate confirmed by official evidence and applicant-specific academic eligibility confirmed
  *
  * A "yes" without official evidence counts as unknown. Labels like "fully funded" in a title are ignored.
  */

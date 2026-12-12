@@ -848,5 +848,370 @@
     ],
     "verificationNotes": "Eligibility, stipend and international fee arrangements are all on pages not yet reviewed.",
     "confidence": "low"
+  },
+  {
+    "recordType": "researched",
+    "selectionCriteria": [
+      {
+        "text": "Master’s degree in a relevant, preferably multidisciplinary field such as law, political science, climate and energy studies, governance, planning, institutional and/or organisational studies; plus a degree or course related to sustainability or environmental management/policy.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1"
+      }
+    ],
+    "department": "International Institute for Industrial Environmental Economics (IIIEE)",
+    "programme": "Third-cycle doctoral studies",
+    "researchGroup": "International Institute for Industrial Environmental Economics (IIIEE)",
+    "supervisors": [
+      {
+        "name": "Carl Dalhammar",
+        "url": "https://www.iiiee.lu.se/"
+      }
+    ],
+    "allowances": [
+      "Full-time salaried doctoral employment",
+      "Employee benefits",
+      "No tuition fees for PhD studies"
+    ],
+    "extraCosts": {
+      "visa": "unknown",
+      "immigrationHealthSurcharge": "unknown",
+      "travel": "unknown",
+      "relocation": "unknown",
+      "dependants": "unknown",
+      "note": "The vacancy does not state whether visa, relocation, travel or dependant costs are covered. Lund University states residence-permit arrangements follow acceptance."
+    },
+    "startNote": "As soon as possible; first day of employment by agreement.",
+    "minimumDegree": "Master’s degree in a relevant multidisciplinary field, with a degree or completed course related to sustainability or environmental management/policy.",
+    "english": {
+      "requirement": "Very good knowledge of English, spoken and written; no specific test score stated in the vacancy.",
+      "tests": []
+    },
+    "requiredDocuments": [
+      "CV",
+      "Cover letter",
+      "Proposed research plan (maximum 3 pages)",
+      "Relevant Master’s thesis or degree project",
+      "Degree certificates and study certificates/transcripts"
+    ],
+    "proposalRequired": "yes",
+    "supervisorContactRequired": "unknown",
+    "separateScholarshipApplication": "unknown",
+    "selectionStages": [
+      "Submit application in English through Varbi, including CV, cover letter, research plan (maximum 3 pages), relevant thesis and degree/study certificates."
+    ],
+    "competitionNote": "One position available.",
+    "firstListed": "2026-12-04",
+    "discrepancies": [],
+    "outstanding": [
+      "Ask the contact person whether an MSc in Project Management, alongside a BSc in Economics, meets the specific subject requirement for this doctoral project.",
+      "Confirm whether Mahlet's degree includes a completed course related to sustainability or environmental management/policy; this is explicitly required.",
+      "Confirm that Ethiopian nationals are eligible for this advertised employment and clarify any work/residence-permit process.",
+      "Request the current doctoral-student salary amount or salary scale for this position.",
+      "Confirm whether any additional English-language certificate is required."
+    ],
+    "durationNote": "Four years of full-time doctoral study; the vacancy states full-time fixed-term employment. Employment may be extended for teaching or other departmental duties.",
+    "country": "Sweden",
+    "id": "lund-circular-economy-policy-2027",
+    "title": "Doctoral student in product policies and circular economy",
+    "university": "Lund University",
+    "subjects": [
+      "Environmental Policy",
+      "Circular Economy",
+      "Governance",
+      "Management",
+      "Sustainability",
+      "Organisational Studies"
+    ],
+    "themes": [
+      "circular economy",
+      "sustainability policy",
+      "environmental management",
+      "governance",
+      "organisational sustainability",
+      "resource efficiency",
+      "product policy"
+    ],
+    "programmeUrl": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+    "fundingUrl": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies",
+    "scholarshipName": "Salaried doctoral student employment",
+    "fundingProvider": "Lund University",
+    "fundingModel": "studentship",
+    "eligibility": {
+      "international": "unknown",
+      "ethiopian": "unknown",
+      "restrictedTo": null,
+      "note": "The vacancy does not explicitly state nationality eligibility. Lund welcomes applicants with diverse backgrounds, but this is not sufficient evidence to confirm Ethiopian eligibility."
+    },
+    "tuition": {
+      "coverage": "full-international",
+      "internationalFeeCoveredInFull": "yes",
+      "note": "Lund University states there are no tuition fees for PhD studies. This applies to doctoral studies rather than ordinary fee-paying Master's programmes."
+    },
+    "stipend": {
+      "provided": "yes",
+      "amount": null,
+      "currency": "SEK",
+      "frequency": "per month",
+      "rateYear": null,
+      "note": "The vacancy confirms a monthly salary for full-time employment but does not publish the amount. Lund states doctoral-student salaries are set by faculty and progress by salary steps."
+    },
+    "durationYears": 4,
+    "deadline": {
+      "date": "2026-12-25T23:59:00+01:00",
+      "type": "admissions",
+      "timezone": "Europe/Stockholm",
+      "note": "Application closes 25 December 2026. The recruitment page does not specify a clock time; date is represented as end of local day.",
+      "steps": []
+    },
+    "startDate": null,
+    "entryRequirements": "A relevant, preferably multidisciplinary Master's degree (examples include law, political science, climate and energy studies, governance, planning, institutional and/or organisational studies) and a degree or course related to sustainability or environmental management/policy. Very good spoken and written English is required.",
+    "lastVerified": "2026-12-12T00:00:00+03:00",
+    "sources": [
+      {
+        "label": "Lund University Varbi — Doctoral student in product policies and circular economy",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1"
+      },
+      {
+        "label": "Lund University — Doctoral studies (no tuition fees; salaried doctoral positions)",
+        "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies"
+      },
+      {
+        "label": "Lund University Staff Pages — Terms of employment for doctoral students",
+        "url": "https://www.staff.lu.se/research-and-education/research-support/doctoral-education/terms-employment-doctoral-students"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "tuition",
+        "claim": "There are no tuition fees for PhD studies at Lund University.",
+        "url": "https://www.lunduniversity.lu.se/study/study-opportunities-lund-university/doctoral-studies",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "stipend",
+        "claim": "The advertised doctoral position is full-time employment and salary is paid monthly.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "duration",
+        "claim": "Third-cycle studies are full-time for four years; this position is fixed-term full-time employment.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "deadline",
+        "claim": "Last application date is 25 December 2026.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "entry",
+        "claim": "Specific admission requirement is a relevant Master's degree and a degree or course related to sustainability or environmental management/policy.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "english",
+        "claim": "Very good knowledge of English, spoken and written, is required.",
+        "url": "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      }
+    ],
+    "verificationNotes": "This is a genuine full-time salaried doctoral employment position, with no tuition fees for Swedish PhD studies and a four-year doctoral structure. It is retained in the review queue rather than marked verified because the vacancy does not explicitly confirm international or Ethiopian eligibility, does not publish the salary amount, and Mahlet's MSc Project Management must be assessed against the specific subject requirement. A completed sustainability/environmental management or policy course is explicitly required. Do not treat it as an eligible match until these points are confirmed.",
+    "confidence": "medium"
+  },
+  {
+    "recordType": "researched",
+    "selectionCriteria": [
+      {
+        "text": "Master’s degree in a relevant discipline such as urban studies, human geography, political science, public policy or administration, development studies, environmental governance, or planning.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements"
+      },
+      {
+        "text": "Background in, or solid knowledge concerning, energy justice, urban infrastructure governance and/or governance of the water-energy-food nexus; experience with qualitative or policy-oriented research.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements"
+      }
+    ],
+    "department": "Department of Human Geography and Spatial Planning, Faculty of Geosciences",
+    "programme": "PhD in Human Geography and Spatial Planning",
+    "researchGroup": null,
+    "supervisors": [
+      {
+        "name": "Dr Shaun Smith",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements"
+      }
+    ],
+    "allowances": [
+      "Gross monthly salary",
+      "8% holiday pay",
+      "8.3% year-end bonus",
+      "Pension scheme",
+      "Partially paid parental leave"
+    ],
+    "extraCosts": {
+      "visa": "unknown",
+      "immigrationHealthSurcharge": "unknown",
+      "travel": "unknown",
+      "relocation": "unknown",
+      "dependants": "unknown",
+      "note": "The university will arrange support for international candidates who need a visa/work permit, but the vacancy does not say that visa or relocation costs are paid."
+    },
+    "startNote": "Start date not stated in the vacancy.",
+    "minimumDegree": "Master’s degree in a relevant discipline such as urban studies, human geography, political science, public policy or administration, development studies, environmental governance, or planning.",
+    "english": {
+      "requirement": "Excellent written and spoken English.",
+      "tests": []
+    },
+    "requiredDocuments": [
+      "Curriculum vitae",
+      "Letter of motivation",
+      "Bachelor’s and Master’s diplomas and grade lists in English if selected and holding an international Master's diploma"
+    ],
+    "proposalRequired": "unknown",
+    "supervisorContactRequired": "unknown",
+    "separateScholarshipApplication": "unknown",
+    "selectionStages": [
+      "Submit CV and motivation letter via Utrecht University",
+      "First-round interviews scheduled for 8 February 2027"
+    ],
+    "competitionNote": "One advertised vacancy. The first year is a probationary assessment period before extension to four years.",
+    "firstListed": "2026-12-08",
+    "discrepancies": [],
+    "outstanding": [
+      "Confirm whether an MSc in Project Management together with a BSc in Economics meets the required Master's discipline; the listed relevant fields do not explicitly include project management or economics.",
+      "Confirm whether Mahlet has sufficient background or research/work experience in energy justice, urban infrastructure governance, or the water-energy-food nexus.",
+      "Confirm whether Ethiopian nationals are eligible for the employment and what work-permit documentation is needed.",
+      "Confirm whether doctoral candidates employed on this project pay any tuition or programme fees; the vacancy does not state this.",
+      "Clarify the conditions and assessment criteria for extending the initial one-year appointment to the full four years."
+    ],
+    "durationNote": "Initial one-year appointment, extendable to a total of four years after a successful assessment in the first year. The intended outcome is a doctorate within this period.",
+    "country": "Netherlands",
+    "id": "utrecht-africa-water-food-energy-governance-2027",
+    "title": "PhD: Governing just energy transitions in Africa's peri-urban settlements",
+    "university": "Utrecht University",
+    "subjects": [
+      "Development Studies",
+      "Public Policy",
+      "Governance",
+      "Human Geography",
+      "Economics",
+      "Sustainability"
+    ],
+    "themes": [
+      "food security",
+      "water-energy-food nexus",
+      "food systems governance",
+      "energy justice",
+      "development studies",
+      "public policy",
+      "urban governance",
+      "African sustainability",
+      "institutional governance"
+    ],
+    "programmeUrl": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+    "fundingUrl": "https://www.uu.nl/en/organisation/phd-programmes/phd-in-utrecht/salary-and-labour-market",
+    "scholarshipName": "Salaried PhD candidate employment",
+    "fundingProvider": "Utrecht University",
+    "fundingModel": "studentship",
+    "eligibility": {
+      "international": "yes",
+      "ethiopian": "unknown",
+      "restrictedTo": null,
+      "note": "The official vacancy explicitly addresses international candidates who require a visa/work permit and says the university will arrange the process with its International Service Desk. Ethiopian eligibility is not separately stated."
+    },
+    "tuition": {
+      "coverage": "unknown",
+      "internationalFeeCoveredInFull": "unknown",
+      "note": "The vacancy is a salaried PhD employment position, but the vacancy and general employment terms reviewed do not explicitly state whether tuition or programme fees are charged for this specific doctoral track. Confirm with the university."
+    },
+    "stipend": {
+      "provided": "yes",
+      "amount": 3204,
+      "currency": "EUR",
+      "frequency": "per month",
+      "rateYear": "2026/27",
+      "note": "Gross monthly salary starts at €3,204 and rises to €4,051 on the university salary scale; 8% holiday pay and 8.3% year-end bonus are additional."
+    },
+    "durationYears": 4,
+    "deadline": {
+      "date": "2027-01-19T23:59:00+01:00",
+      "type": "admissions",
+      "timezone": "Europe/Amsterdam",
+      "note": "Application deadline 19 January 2027 at 23:59 Amsterdam time.",
+      "steps": []
+    },
+    "startDate": null,
+    "entryRequirements": "Master’s degree in a relevant discipline (examples: urban studies, human geography, political science, public policy or administration, development studies, environmental governance, planning). Applicants must also have background or solid knowledge in energy justice, urban infrastructure governance or governance of the water-energy-food nexus, plus qualitative or policy-oriented research experience. Excellent written and spoken English.",
+    "lastVerified": "2026-12-12T00:00:00+03:00",
+    "sources": [
+      {
+        "label": "Utrecht University — Official vacancy",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements"
+      },
+      {
+        "label": "Utrecht University — PhD salary and labour market",
+        "url": "https://utrecht-universiteit.nl/en/organisation/phd-programmes/phd-in-utrecht/salary-and-labour-market"
+      },
+      {
+        "label": "Utrecht University — Types of PhD positions",
+        "url": "https://www.uu.nl/en/organisation/phd-programmes/starting-a-phd-track/types-of-phd-positions"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "eligibility.international",
+        "claim": "The vacancy explicitly describes international candidates who require a visa/work permit and states the university will arrange the process with its International Service Desk.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "stipend",
+        "claim": "The position offers a gross monthly salary of €3,204 to €4,051 on the PhD candidate salary scale, plus holiday pay and year-end bonus.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "duration",
+        "claim": "The initial appointment is one year and may be extended to a total of four years after successful assessment in the first year.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "deadline",
+        "claim": "The application deadline is 19 January 2027 at 23:59 Europe/Amsterdam.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "entry",
+        "claim": "The vacancy requires a Master's degree in a relevant discipline and background or knowledge in energy justice, urban infrastructure governance or the water-energy-food nexus.",
+        "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T00:00:00+03:00",
+        "addedBy": "researcher"
+      }
+    ],
+    "verificationNotes": "Strong thematic match to food security, African food-water-energy systems, governance and policy. The vacancy is a salaried PhD employment position with a stated monthly salary, holiday pay and benefits. It is retained in the review queue, not the verified fully funded results, because the vacancy does not explicitly confirm tuition/programme fee treatment or Ethiopian nationality eligibility. Academic fit is uncertain: the required Master's disciplines do not explicitly list project management or economics, and relevant knowledge of the water-energy-food nexus/energy justice is required. The first year is conditional, with extension to four years after successful assessment.",
+    "confidence": "medium"
   }
 ]

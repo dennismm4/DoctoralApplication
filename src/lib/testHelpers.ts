@@ -1,11 +1,11 @@
 import type { Evidence, EvidenceField, Opportunity } from '../types'
 
-/** Test helpers: a fully evidenced, verified opportunity. Not a real record. */
+/** Test helpers: a fully evidenced award. Applicant-specific academic eligibility is confirmed separately. */
 export const URL = 'https://www.example.ac.uk/funding'
 export const ev = (field: EvidenceField, sourceType: Evidence['sourceType'] = 'official'): Evidence => ({ field, claim: 'x', url: URL, sourceType, retrieved: '2026-10-14T12:00:00Z' })
 export const ALL_EVIDENCE: Evidence[] = (['eligibility.international', 'eligibility.ethiopian', 'tuition', 'stipend', 'duration', 'deadline'] as EvidenceField[]).map((f) => ev(f))
 
-/** A fully verified, fully funded, open opportunity with complete official evidence. Each test breaks one thing. */
+/** A fully evidenced, fully funded, open opportunity. Tests must separately confirm applicant-specific academic eligibility. */
 export function base(over: Partial<Opportunity> = {}): Opportunity {
   return {
     id: 'test',

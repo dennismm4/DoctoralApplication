@@ -1,0 +1,103 @@
+name: Scholarship discovery and refresh
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+  issues: write
+
+concurrency:
+  group: scholarship-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    name: Discover opportunities and refresh existing records
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Restore discovery snapshots
+        uses: actions/cache/restore@v4
+        with:
+          path: scripts/discovery/state/snapshots.json
+          key: discovery-snapshots-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            discovery-snapshots-${{ runner.os }}-
+
+      - name: Run live discovery and refresh
+        run: pnpm discover --out discovery-output --update-snapshots
+
+      - name: Add report to workflow summary
+        if: always() && hashFiles('discovery-output/report.md') != ''
+        run: cat discovery-output/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload discovery report
+        if: always() && hashFiles('discovery-output/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: scholarship-discovery-${{ github.run_number }}
+          path: discovery-output/
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Save updated discovery snapshots
+        if: success() && hashFiles('scripts/discovery/state/snapshots.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: scripts/discovery/state/snapshots.json
+          key: discovery-snapshots-${{ runner.os }}-${{ github.run_id }}
+
+      - name: Update the Scholarship review queue issue
+        if: always() && hashFiles('discovery-output/report.md') != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const report = fs.readFileSync('discovery-output/report.md', 'utf8');
+            const { owner, repo } = context.repo;
+            const title = 'Scholarship review queue';
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', per_page: 100
+            });
+            let issue = issues.find(item => item.title === title && !item.pull_request);
+            if (!issue) {
+              const created = await github.rest.issues.create({
+                owner, repo, title,
+                body: 'Automated discovery reports and refresh flags. This issue is a human-review queue only; the workflow never edits or verifies opportunity records.'
+              });
+              issue = created.data;
+            }
+            const body = [
+              '## Automated scholarship discovery report',
+              '',
+              'This is a lead and refresh report, not a verification decision. Review each opportunity against the official source before changing the dataset.',
+              '',
+              report,
+              '',
+              '---',
+              `Workflow run: ${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: issue.number, body
+            });

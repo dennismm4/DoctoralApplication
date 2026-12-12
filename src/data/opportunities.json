@@ -1229,7 +1229,23 @@
     "department": "School of Geography and Sustainable Development",
     "programme": "PhD in Geography or Sustainable Development (student-led or staff-led proposal)",
     "researchGroup": "School of Geography and Sustainable Development",
-    "supervisors": [],
+    "supervisors": [
+      {
+        "name": "Dr Lydia Cole",
+        "email": "lesc1@st-andrews.ac.uk",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/people/lesc1",
+        "themes": [
+          "agricultural landscapes",
+          "just transition",
+          "smallholder livelihoods",
+          "sustainable land management",
+          "tropical peatlands",
+          "environmental governance",
+          "human-environment interactions"
+        ],
+        "note": "Lead supervisor for the staff-led project 'Co-designing a Just Transition in Malaysia's agricultural landscapes: Towards low carbon and nature-positive solutions for smallholders on peat'."
+      }
+    ],
     "allowances": [
       "Research and Training Support Grant: £750 per year",
       "Paid teaching opportunities may be available separately"
@@ -1275,9 +1291,9 @@
     "discrepancies": [],
     "outstanding": [
       "Confirm Mahlet's MSc final grade meets the Ethiopia-specific B+ / GPA 3.5 threshold or obtain written confirmation of equivalence.",
-      "Identify an SGSD supervisor willing to support a proposal on food systems, supply chains, sustainability or development.",
-      "Confirm that the proposed topic is within the School's remit and agree the teaching contribution described in the application.",
+      "Contact Dr Lydia Cole to discuss whether Mahlet's economics and project-management background fits the Malaysia agricultural landscapes / just transition project, and whether she would support an application.",
       "Check the English Profile 6-D requirement against Mahlet's prior education and available evidence.",
+      "Prepare the two-page staff-led proposal unedited if applying to Dr Cole's project; the School requires the staff-led project proposal to be uploaded unedited.",
       "Important: St Andrews expressly prohibits AI-generated content in application documents. Mahlet must write and review all submitted application text herself; do not use generated drafts for this application."
     ],
     "durationNote": "3.5 years (pro-rata).",
@@ -1343,7 +1359,7 @@
     },
     "startDate": "2027-09-27",
     "entryRequirements": "For applicants normally resident in Ethiopia, the university's country page states that postgraduate candidates are expected to hold a Master's degree from an accredited institution with an overall mark of B+ or GPA 3.5. The proposed research must fit the School of Geography and Sustainable Development. Student-led applicants must secure a supervisor's support.",
-    "lastVerified": "2026-12-12T10:50:00+03:00",
+    "lastVerified": "2026-12-12T13:00:00+03:00",
     "sources": [
       {
         "label": "University of St Andrews — Postgraduate research degrees and SGSD PhD Scholarships",
@@ -1364,6 +1380,10 @@
       {
         "label": "University of St Andrews — postgraduate English requirements",
         "url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/postgraduate/"
+      },
+      {
+        "label": "University of St Andrews — Dr Lydia Cole profile",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/people/lesc1"
       }
     ],
     "evidence": [
@@ -1448,9 +1468,17 @@
         "sourceType": "official",
         "retrieved": "2026-12-12T10:50:00+03:00",
         "addedBy": "researcher"
+      },
+      {
+        "field": "supervisor",
+        "claim": "Dr Lydia Cole is the named lead for the staff-led project on co-designing a just transition in Malaysia's agricultural landscapes and is accepting postgraduate research students; her profile lists research on tropical ecosystems, agricultural expansion, and sustainable land management.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/people/lesc1",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T13:00:00+03:00",
+        "addedBy": "researcher"
       }
     ],
-    "verificationNotes": "Funding duration, stipend, full international tuition coverage, deadline, open-to-all-nationalities status and the Ethiopia-specific postgraduate entry threshold are supported by official university pages. The opportunity remains a review-queue item until Mahlet's MSc grade is checked and an SGSD supervisor confirms fit and support. The university expressly prohibits AI-generated content in application documents. The scholarship excludes visa/IHS and relocation costs.",
+    "verificationNotes": "Funding duration, stipend, full international tuition coverage, deadline, open-to-all-nationalities status and the Ethiopia-specific postgraduate entry threshold are supported by official university pages. The opportunity remains a review-queue item until Mahlet's MSc grade is checked and an SGSD supervisor confirms fit and support. The university expressly prohibits AI-generated content in application documents. The scholarship excludes visa/IHS and relocation costs. Best identified supervisor lead: Dr Lydia Cole. Her project is thematically relevant to agricultural sustainability and just transition, but Mahlet should confirm whether the project's ecological/peatland focus fits her research goals and academic background.",
     "confidence": "medium"
   },
   {
@@ -1501,7 +1529,7 @@
       "travel": "unknown",
       "relocation": "unknown",
       "dependants": "unknown",
-      "note": "The advert does not specify whether visa, Immigration Health Surcharge, relocation or dependant costs are covered."
+      "note": "The advert does not specify whether visa, Immigration Health Surcharge, relocation or dependant costs are covered. The Grand Union ESRC award conditions require UK residence close to the registering university throughout the award, except for integral overseas fieldwork, conferences and training."
     },
     "startNote": "October 2027.",
     "minimumDegree": "Upper second-class honours degree in a relevant subject area or equivalent; overseas degrees assessed under UK ENIC. A Master's is not stated as mandatory for the studentship.",
@@ -1540,8 +1568,10 @@
     ],
     "outstanding": [
       "Ask the Open University Graduate School in writing whether the studentship pays the full international PhD fee for an Ethiopian applicant, including any difference above the Home fee rate.",
+      "Confirm that the award's UK-residency requirement and campus-based study arrangements are workable; ESRC award conditions require study to be undertaken in the UK and residence near the registering university.",
       "Confirm the relevant ESRC pathway and that Mahlet's BSc Economics and MSc Project Management meet the subject and UK ENIC equivalence requirements.",
       "Confirm the English-language evidence required for an Ethiopian applicant.",
+      "Confirm whether the university can sponsor a Student visa for this campus-based PhD and what visa-related costs are not covered.",
       "Important: the advert prohibits use of generative AI to write the research proposal or complete the application form. Any other generative-AI use must be declared at the end of the proposal. Mahlet must prepare the prohibited materials herself."
     ],
     "durationNote": "Expected 3.5 years full-time from October 2027; award length may vary with prior training and ESRC training requirements.",
@@ -1608,8 +1638,8 @@
       ]
     },
     "startDate": "2027-10-01",
-    "entryRequirements": "Applicants must hold an upper second-class honours degree in a relevant subject area or equivalent; overseas degrees are assessed under the UK ENIC framework. The project welcomes backgrounds in operations and supply chain management, business and management of non-profit organisations, sustainability or food studies. A Master's is not listed as mandatory.",
-    "lastVerified": "2026-12-12T11:00:00+03:00",
+    "entryRequirements": "Applicants must hold an upper second-class honours degree in a relevant subject area or equivalent; overseas degrees are assessed under the UK ENIC framework. The project welcomes backgrounds in operations and supply chain management, business and management of non-profit organisations, sustainability or food studies. A Master's is not listed as mandatory. ESRC award conditions require the student to undertake all study within the UK (except integral overseas fieldwork, conferences and training) and reside close to the registering university. It is not an overseas distance-learning award.",
+    "lastVerified": "2026-12-12T13:00:00+03:00",
     "sources": [
       {
         "label": "The Open University — official vacancy and funding details",
@@ -1626,6 +1656,10 @@
       {
         "label": "Grand Union DTP — FAQs",
         "url": "https://www.granduniondtp.ac.uk/faqs"
+      },
+      {
+        "label": "Grand Union DTP — ESRC eligibility and award conditions (UK residency)",
+        "url": "https://www.granduniondtp.ac.uk/eligibility"
       }
     ],
     "evidence": [
@@ -1692,9 +1726,17 @@
         "sourceType": "official",
         "retrieved": "2026-12-12T11:00:00+03:00",
         "addedBy": "researcher"
+      },
+      {
+        "field": "residency",
+        "claim": "All study undertaken as part of the ESRC award must be carried out within the UK, except integral overseas fieldwork, conferences and training; students must reside close to the registering university.",
+        "url": "https://www.granduniondtp.ac.uk/eligibility",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T13:00:00+03:00",
+        "addedBy": "researcher"
       }
     ],
-    "verificationNotes": "The project is a strong subject match and the official vacancy confirms international applicants, an annual stipend and an expected 3.5-year award. The full international fee is not confirmed; this is the decisive funding gate and the record must remain in the review queue until the Open University confirms the international fee is paid in full. International awards are capped at 30%. The advert prohibits generative AI for the research proposal and application form.",
+    "verificationNotes": "The project is a strong subject match and the official vacancy confirms international applicants, an annual stipend and an expected 3.5-year award. The full international fee is not confirmed; this is the decisive funding gate and the record must remain in the review queue until the Open University confirms the international fee is paid in full. International awards are capped at 30%. The advert prohibits generative AI for the research proposal and application form. ESRC award conditions require UK residence near the registering university; this is not an award that can be held while remaining resident in Ethiopia or another country for ordinary study. A separate Open University Department of People and Organisations funding route explicitly offers only a fee bursary and no stipend for students studying outside the UK; it must not be confused with this Grand Union collaborative award.",
     "confidence": "medium"
   }
 ]

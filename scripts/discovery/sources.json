@@ -9,7 +9,9 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.ukri.org/what-we-do/developing-people-and-skills/find-studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"],
+      "urls": [
+        "https://www.ukri.org/what-we-do/developing-people-and-skills/find-studentships-and-doctoral-training/get-a-studentship-to-fund-your-doctorate/"
+      ],
       "linkedRecordIds": [],
       "knownConstraints": "UKRI states it only contributes up to the Home fee rate. A UKRI-funded place is fully funded for an international student only if the university waives or pays the difference — check each one.",
       "status": "monitor"
@@ -22,8 +24,15 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 14,
-      "urls": ["https://wrdtp.ac.uk/studentships/", "https://www.york.ac.uk/study/postgraduate-research/funding/esrc/", "https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28"],
-      "linkedRecordIds": ["york-esrc-wrdtp-2027", "leeds-esrc-wrdtp-2027"],
+      "urls": [
+        "https://wrdtp.ac.uk/studentships/",
+        "https://www.york.ac.uk/study/postgraduate-research/funding/esrc/",
+        "https://phd.leeds.ac.uk/funding/470-esrc-white-rose-dtp-studentships-2027-28"
+      ],
+      "linkedRecordIds": [
+        "york-esrc-wrdtp-2027",
+        "leeds-esrc-wrdtp-2027"
+      ],
       "knownConstraints": "International awards capped at 30%. International fee waiver is decided by each university. WRDTP/Stuart Hall Foundation Awards exclude international students.",
       "status": "tracked"
     },
@@ -35,8 +44,13 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 14,
-      "urls": ["https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply", "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply/faqs"],
-      "linkedRecordIds": ["mgs-esrc-dtp-2027"],
+      "urls": [
+        "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply",
+        "https://warwick.ac.uk/fac/cross_fac/mgsdtp/studentships/howtoapply/faqs"
+      ],
+      "linkedRecordIds": [
+        "mgs-esrc-dtp-2027"
+      ],
       "knownConstraints": "ESRC awards cover tuition at the Home rate; international difference depends on the institution.",
       "status": "tracked"
     },
@@ -48,8 +62,14 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 14,
-      "urls": ["https://www.sgsss.ac.uk/studentships/open-competition/", "https://www.sps.ed.ac.uk/study/prospective/postgraduate-research-programmes/scholarships/uk-research-council-awards/esrc-awards"],
-      "linkedRecordIds": ["sgsss-edinburgh-2027", "stirling-sgsss-2026"],
+      "urls": [
+        "https://www.sgsss.ac.uk/studentships/open-competition/",
+        "https://www.sps.ed.ac.uk/study/prospective/postgraduate-research-programmes/scholarships/uk-research-council-awards/esrc-awards"
+      ],
+      "linkedRecordIds": [
+        "sgsss-edinburgh-2027",
+        "stirling-sgsss-2026"
+      ],
       "knownConstraints": "In the 2026 round Stirling covered Home fees only for international awardees. Supervisor contact is required before applying.",
       "status": "tracked"
     },
@@ -61,7 +81,9 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 14,
-      "urls": ["https://research.reading.ac.uk/foodbiosystems/"],
+      "urls": [
+        "https://research.reading.ac.uk/foodbiosystems/"
+      ],
       "linkedRecordIds": [],
       "knownConstraints": "Food systems themes (sustainability, safety, nutrition, economic resilience). No current-round details found on 14 Oct 2026 — monitor for 2027 entry projects.",
       "status": "monitor"
@@ -74,8 +96,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://brunel.ac.uk/research/Research-degrees/DTPs/UK-Food-Systems-Doctoral-Training-Centre"],
-      "linkedRecordIds": ["ukfs-cdt-food-systems"],
+      "urls": [
+        "https://brunel.ac.uk/research/Research-degrees/DTPs/UK-Food-Systems-Doctoral-Training-Centre"
+      ],
+      "linkedRecordIds": [
+        "ukfs-cdt-food-systems"
+      ],
       "knownConstraints": "Most recent round found is historic (2022). Watch for a new intake.",
       "status": "monitor"
     },
@@ -87,8 +113,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.exeter.ac.uk/study/funding/award/?id=5748"],
-      "linkedRecordIds": ["exeter-gw4-food-security-2026"],
+      "urls": [
+        "https://www.exeter.ac.uk/study/funding/award/?id=5748"
+      ],
+      "linkedRecordIds": [
+        "exeter-gw4-food-security-2026"
+      ],
       "knownConstraints": "Projects are in competition for funding; NERC rules on international fees apply.",
       "status": "monitor"
     },
@@ -100,8 +130,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 60,
-      "urls": ["https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships/"],
-      "linkedRecordIds": ["commonwealth-phd-2027"],
+      "urls": [
+        "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships/"
+      ],
+      "linkedRecordIds": [
+        "commonwealth-phd-2027"
+      ],
       "knownConstraints": "Ethiopia is not on the eligible-country list (checked 14 Oct 2026). Monitored only in case the list changes.",
       "status": "not-eligible"
     },
@@ -113,8 +147,13 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.gatescambridge.org/programme/the-scholarship/", "https://www.gatescambridge.org/apply/timeline/"],
-      "linkedRecordIds": ["gates-cambridge-2027"],
+      "urls": [
+        "https://www.gatescambridge.org/programme/the-scholarship/",
+        "https://www.gatescambridge.org/apply/timeline/"
+      ],
+      "linkedRecordIds": [
+        "gates-cambridge-2027"
+      ],
       "knownConstraints": "Non-US round deadline is the course funding deadline (December or January).",
       "status": "tracked"
     },
@@ -126,8 +165,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.student-funding.cam.ac.uk/fund/cambridge-international-scholarship-2026"],
-      "linkedRecordIds": ["cambridge-trust-international-2027"],
+      "urls": [
+        "https://www.student-funding.cam.ac.uk/fund/cambridge-international-scholarship-2026"
+      ],
+      "linkedRecordIds": [
+        "cambridge-trust-international-2027"
+      ],
       "knownConstraints": "Overseas fee status required; course must be on the eligible list.",
       "status": "tracked"
     },
@@ -139,8 +182,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.ox.ac.uk/clarendon"],
-      "linkedRecordIds": ["clarendon-2027"],
+      "urls": [
+        "https://www.ox.ac.uk/clarendon"
+      ],
+      "linkedRecordIds": [
+        "clarendon-2027"
+      ],
       "knownConstraints": "Automatic consideration if you apply by the December or January course deadline.",
       "status": "tracked"
     },
@@ -152,8 +199,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-40"],
-      "linkedRecordIds": ["edinburgh-economics-cra-2026"],
+      "urls": [
+        "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-40"
+      ],
+      "linkedRecordIds": [
+        "edinburgh-economics-cra-2026"
+      ],
       "knownConstraints": "Listings vary by school and year; the 2026/27 Economics award closed 23 June 2026.",
       "status": "monitor"
     },
@@ -165,8 +216,13 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.manchester.ac.uk/study/postgraduate-research/funding/presidents-doctoral-scholar-award", "https://humanities.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/presidents-doctoral-scholar-award"],
-      "linkedRecordIds": ["manchester-pds-humanities-2027"],
+      "urls": [
+        "https://www.manchester.ac.uk/study/postgraduate-research/funding/presidents-doctoral-scholar-award",
+        "https://humanities.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/presidents-doctoral-scholar-award"
+      ],
+      "linkedRecordIds": [
+        "manchester-pds-humanities-2027"
+      ],
       "knownConstraints": "Awards are tied to themed projects; fee level for international students not stated.",
       "status": "tracked"
     },
@@ -178,8 +234,12 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_international/"],
-      "linkedRecordIds": ["warwick-chancellors-2027"],
+      "urls": [
+        "https://warwick.ac.uk/services/dc/schols_fund/scholarships_and_funding/chancellors_international/"
+      ],
+      "linkedRecordIds": [
+        "warwick-chancellors-2027"
+      ],
       "knownConstraints": "Separate scholarship application; cannot be deferred.",
       "status": "tracked"
     },
@@ -191,8 +251,13 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 30,
-      "urls": ["https://www.lse.ac.uk/study-at-lse/graduate/prospective-students/how-to-apply/when-to-apply", "https://www.lse.ac.uk/study-at-lse/Graduate/Fees-and-Funding"],
-      "linkedRecordIds": ["lse-phd-studentship-2027"],
+      "urls": [
+        "https://www.lse.ac.uk/study-at-lse/graduate/prospective-students/how-to-apply/when-to-apply",
+        "https://www.lse.ac.uk/study-at-lse/Graduate/Fees-and-Funding"
+      ],
+      "linkedRecordIds": [
+        "lse-phd-studentship-2027"
+      ],
       "knownConstraints": "Overseas fee coverage and stipend amount need confirming.",
       "status": "tracked"
     },
@@ -204,9 +269,75 @@
       "kind": "official",
       "enabled": true,
       "cadenceDays": 14,
-      "urls": ["https://phd.leeds.ac.uk/search"],
+      "urls": [
+        "https://phd.leeds.ac.uk/search"
+      ],
       "linkedRecordIds": [],
       "knownConstraints": "Listing page — individual awards must be opened and verified.",
+      "status": "monitor"
+    },
+    {
+      "id": "euraxess-europe",
+      "name": "EURAXESS Jobs (European research vacancies)",
+      "provider": "European Commission / EURAXESS",
+      "category": "european-research-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 7,
+      "urls": [
+        "https://euraxess.ec.europa.eu/jobs/search"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Vacancy discovery only. Open each employer's official vacancy page and verify salaried employment, gross salary, contract duration, doctoral admission, nationality eligibility and research fit. Do not treat a listing as funded until the employment terms are confirmed.",
+      "status": "monitor"
+    },
+    {
+      "id": "msca-doctoral-networks",
+      "name": "Marie Skłodowska-Curie Actions Doctoral Networks",
+      "provider": "European Commission",
+      "category": "european-doctoral-funding",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 30,
+      "urls": [
+        "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Doctoral Network vacancies are usually recruited by individual host institutions. Check each vacancy's employment contract, mobility rule, doctoral admission and eligibility; programme-level funding is not proof that a specific position is open.",
+      "status": "monitor"
+    },
+    {
+      "id": "finland-university-careers",
+      "name": "Finnish university doctoral researcher vacancies",
+      "provider": "Finnish universities",
+      "category": "finland-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.helsinki.fi/en/about-us/careers/open-positions",
+        "https://www.aalto.fi/en/open-positions",
+        "https://www.utu.fi/en/university/jobs",
+        "https://www.tuni.fi/en/about-us/come-work-us/open-positions",
+        "https://www.uef.fi/en/open-positions"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Monitor salaried Doctoral Researcher / Doctoral Student employment vacancies. Admission-only places and tuition waivers do not meet the fully funded requirement. Verify salary, employment period, degree eligibility and English-language requirements per vacancy.",
+      "status": "monitor"
+    },
+    {
+      "id": "wageningen-research-jobs",
+      "name": "Wageningen University & Research PhD vacancies",
+      "provider": "Wageningen University & Research",
+      "category": "netherlands-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.wur.nl/en/vacancies.htm"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Many PhD roles are salaried employment, but requirements are project-specific. Check the official vacancy for salary scale, contract duration, degree background and quantitative / technical prerequisites.",
       "status": "monitor"
     },
     {

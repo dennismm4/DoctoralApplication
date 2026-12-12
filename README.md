@@ -12,7 +12,7 @@ Funding eligibility is a **gate, not a score**. Every record is put into exactly
 
 | State | Meaning | Where it appears |
 |---|---|---|
-| **Not eligible** | Nationality/country-list/residence rules exclude Ethiopian applicants, the institution is outside the UK, or she recorded that she does not meet entry requirements | Archive |
+| **Not eligible** | Nationality/country-list/residence rules exclude Ethiopian applicants, or she recorded that she does not meet entry requirements | Archive |
 | **Funding shortfall / partial** | Self-funded, tuition-only, Home-fee-only, partial fee, or no stipend | Archive |
 | **Deadline passed** | The deadline (or, if none, the start date) has passed | Archive |
 | **Insufficient evidence** | No official source, or 2+ of the 4 core facts unconfirmed (international eligibility, Ethiopian eligibility, international tuition, stipend) | Review queue |
@@ -78,7 +78,7 @@ npm run archive -- --write    # moves them to src/data/archive.json with archive
 The app also archives expired records on the fly, so they never appear as actionable even before the script runs.
 
 ### Funding sources monitored
-UKRI rules; ESRC White Rose DTP; Midlands Graduate School DTP; SGSSS; FoodBioSystems BBSRC DTP; UK Food Systems CDT; NERC GW4+; Commonwealth PhD Scholarships (Ethiopia not eligible, monitored in case that changes); Gates Cambridge; Cambridge Trust; Clarendon (Oxford); Edinburgh; Manchester President's Doctoral Scholar Awards; Warwick Chancellors'; LSE PhD Studentships; Leeds funding search; an aggregator slot (disabled; leads only). Listing a source does not mean it is open or available to Ethiopian applicants.
+UKRI rules; ESRC White Rose DTP; Midlands Graduate School DTP; SGSSS; FoodBioSystems BBSRC DTP; UK Food Systems CDT; NERC GW4+; Commonwealth PhD Scholarships (Ethiopia not eligible, monitored in case that changes); Gates Cambridge; Cambridge Trust; Clarendon (Oxford); Edinburgh; Manchester President's Doctoral Scholar Awards; Warwick Chancellors'; LSE PhD Studentships; Leeds funding search; EURAXESS; MSCA Doctoral Networks; Finnish university career pages; Wageningen PhD vacancies; and an aggregator slot (disabled; leads only). Listing a source does not mean it is open or available to Ethiopian applicants.
 
 ---
 
@@ -240,7 +240,7 @@ docs/DATA_SCHEMA.md                schema, evidence rules, verdict order
 
 ## Tests
 
-`npm test` covers document generation (CV tailoring uses verified entries only and keeps wording verbatim; coursework is never presented as publication; the master CV is never altered; letters name the correct university, department and route; admission vs scholarship letters differ; every relevant document for every actionable opportunity passes the factual audit; word limits at 350/500/800; the audit catches invented figures, software, publications, awards, grades and other universities' names; relevance rules; versions and approval; real .docx and PDF output), Ethiopian eligibility (country lists, restrictions, missing/aggregator/snippet evidence); international tuition (Home-only, partial, unconfirmed vs evidenced waiver, title ignored); incomplete funding evidence (insufficient vs potential, discrepancies, stale, fixtures); expired deadlines (UK end-of-day in GMT/BST, start-date fallback, precedence); the gate-vs-score rule; the checklist (URL rules, promotion, demotion, no mutation); the discovery parser on fixtures (all lead types, date/stipend parsing, diffing); dataset validation and the expected verdict of every real record; no-invented-facts drafting; and rendering of every page.
+`npm test` covers document generation (CV tailoring uses verified entries only and keeps wording verbatim; coursework is never presented as publication; the master CV is never altered; letters name the correct university, department and route; admission vs scholarship letters differ; every relevant document for every actionable opportunity passes the factual audit; word limits at 350/500/800; the audit catches invented figures, software, publications, awards, grades and other universities' names; relevance rules; versions and approval; real .docx and PDF output), Ethiopian eligibility (country lists, restrictions, international locations, missing/aggregator/snippet evidence); international tuition (Home-only, partial, unconfirmed vs evidenced waiver, title ignored); incomplete funding evidence (insufficient vs potential, discrepancies, stale, fixtures); expired deadlines (legacy UK date-only end-of-day in GMT/BST, explicit ISO timestamps for international deadlines, start-date fallback, precedence); the gate-vs-score rule; the checklist (URL rules, promotion, demotion, no mutation); the discovery parser on fixtures (all lead types, date/stipend parsing, diffing); dataset validation and the expected verdict of every real record; no-invented-facts drafting; and rendering of every page.
 
 ## Known limitations
 

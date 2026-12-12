@@ -1,10 +1,29 @@
 # Doctoral Compass
 
-A research-career web app that helps an Ethiopian applicant find **genuinely eligible, fully funded PhD opportunities in the United Kingdom** and prepare accurate, personalised applications — without inventing academic facts.
+A research-career web app that helps an Ethiopian applicant find **genuinely eligible, fully funded doctoral opportunities worldwide**, with Europe prioritised (UK, Finland, Sweden, Norway, Denmark, Germany, Netherlands, Ireland, Switzerland and Austria), and prepare accurate, personalised applications — without inventing academic facts.
 
 Built with React, TypeScript, Vite and Tailwind CSS. Deploys as a static site to GitHub Pages. A scheduled GitHub Action runs the discovery pipeline.
 
 ---
+
+## Geographic scope and destination priorities
+
+Doctoral Compass searches globally, with the following destination order used as a discovery and ranking preference, not as an eligibility shortcut:
+
+1. **United Kingdom**
+2. **Finland**
+3. **Sweden**
+4. **Norway**
+5. **Denmark**
+6. **Germany**
+7. **Netherlands**
+8. **Ireland**
+9. **Switzerland**
+10. **Austria**
+11. **Other European and worldwide destinations**
+12. **Canada (conditional)** — considered when an individual programme or employment offer explicitly supports international applicants and confirms full international tuition plus a sufficient living stipend for the funded period. General funding averages, tuition waivers alone, admission without a funding guarantee, or funding available only to domestic applicants do not qualify.
+
+Destination preference never overrides academic entry requirements, Ethiopian/international eligibility, full international tuition, a living stipend, duration, deadline or official evidence. Canadian opportunities remain leads until the exact programme's international funding terms are verified. The same strict rule applies in every country.
 
 ## How the eligibility engine works
 
@@ -78,29 +97,13 @@ npm run archive -- --write    # moves them to src/data/archive.json with archive
 The app also archives expired records on the fly, so they never appear as actionable even before the script runs.
 
 ### Funding sources monitored
-UKRI rules; ESRC White Rose DTP; Midlands Graduate School DTP; SGSSS; FoodBioSystems BBSRC DTP; UK Food Systems CDT; NERC GW4+; Commonwealth PhD Scholarships (Ethiopia not eligible, monitored in case that changes); Gates Cambridge; Cambridge Trust; Clarendon (Oxford); Edinburgh; Manchester President's Doctoral Scholar Awards; Warwick Chancellors'; LSE PhD Studentships; Leeds funding search; EURAXESS; MSCA Doctoral Networks; Finnish university career pages; Wageningen PhD vacancies; and an aggregator slot (disabled; leads only). Listing a source does not mean it is open or available to Ethiopian applicants.
+UKRI and UK university funding routes; EURAXESS and MSCA Doctoral Networks; Finnish university doctoral researcher vacancies; Swedish university doctoral vacancies (including Lund and Karolinska Institutet); Norwegian university vacancies; University of Copenhagen PhD vacancies; DAAD PhDGermany; Wageningen University & Research; Trinity College Dublin research vacancies; University of Zurich doctoral vacancies; University of Vienna predoctoral vacancies; and Canadian university funding-policy pages (UBC, McGill and Toronto) as conditional leads. Listing a source does not mean a particular vacancy is open, relevant, fully funded or available to Ethiopian applicants.
 
 ---
 
-## Current dataset (verified 14 October 2026)
+## Opportunity dataset status
 
-| Record | State | Deciding facts |
-|---|---|---|
-| ESRC White Rose DTP — University of York | ✅ Verified | Full fee waiver for international applicants; £21,805; Management internal deadline **4 Dec 2026** |
-| Gates Cambridge (International round) | ✅ Verified | Fees at applicable rate, £23,152, visa + IHS + flights; course funding deadline **8 Dec 2026 / 6 Jan 2027** |
-| Warwick Chancellors' Scholarship | ✅ Verified | "Full payment of your academic fees (UK or international)", any nationality, UKRI-rate stipend, 3.5 yrs; course application **7 Dec**, scholarship **10 Dec 2026** |
-| ESRC White Rose DTP — Leeds | ◐ Potential | Fees "at standard UKRI rates" — Leeds waiver not confirmed |
-| Cambridge Trust International Scholarship | ◐ Potential | International fees + maintenance confirmed; amount and duration not stated; internal contradiction on financial need |
-| Clarendon (Oxford) | ◐ Potential | Fees + living grant, no nationality restriction; grant amount and exact course deadline not stated |
-| LSE PhD Studentships | ◐ Potential | "Full fees" — overseas rate not explicit |
-| Manchester PDS (Humanities, 2027) | ◐ Potential | Fee level not stated; page shows conflicting entry years |
-| Midlands Graduate School DTP | ? Insufficient | Eligibility, stipend and international fees on unreviewed pages |
-| SGSSS via Edinburgh | ? Insufficient | Deadlines **19/24 Nov 2026** confirmed; no funding facts |
-| Commonwealth PhD Scholarships | ✕ Not eligible | Ethiopia not on the CSC country list |
-| SGSSS via Stirling (2026) | £ Shortfall | Home fees only; international awardees pay the difference |
-| Edinburgh Economics award, UKFS-CDT, GW4+ project | ○ Deadline passed | Archived for next-cycle planning |
-
-`src/data/fixtures/illustrative.json` holds two clearly labelled **fictional** records for testing; they are hidden by default and can never reach verified status.
+The active and archived datasets are maintained separately from the discovery registry. Discovery pages are leads only and do not automatically create or promote opportunities. See the live app's **Verified PhDs**, **Review Queue** and **Archive** sections for current record states. Always check the official opportunity page before applying; historical rounds are retained for next-cycle planning and are not presented as open.
 
 ---
 

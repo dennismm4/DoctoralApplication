@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import active from '../../data/opportunities.json'
+import archived from '../../data/archive.json'
 import type { DocKind, Opportunity } from '../../types'
 import { assess, isActionable } from '../eligibility'
 import { defaultProfile } from '../profile'
@@ -9,7 +10,7 @@ import { docxBuffer, pdfBytes, toBlocks } from './exportDoc'
 import { relevantKinds, wordCount } from './requirements'
 import { testMaster, testProfile, testTopic } from './testProfile'
 
-const ops = active as Opportunity[]
+const ops = [...active, ...archived] as Opportunity[]
 const op = (id: string) => ops.find((o) => o.id === id)!
 const NOW = new Date('2026-10-14T18:00:00Z')
 const build = (kind: DocKind, o: Opportunity, extra: Partial<Parameters<typeof contextFor>[0]> = {}) => {

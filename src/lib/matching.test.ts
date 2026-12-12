@@ -18,8 +18,8 @@ describe('funding is a gate, not a score', () => {
     expect(m.primary).toBe(false)
   })
   it('only verified records are primary', () => {
-    const a = assess(base(), NOW)
-    expect(scoreMatch(p, base(), a, { entryMet: null, docsDone: 0 }).primary).toBe(true)
+    const a = assess(base(), NOW, { entryMet: true })
+    expect(scoreMatch(p, base(), a, { entryMet: true, docsDone: 0 }).primary).toBe(true)
   })
   it('score has 8 components summing to at most 100', () => {
     const m = scoreMatch(p, base(), assess(base(), NOW), { entryMet: true, docsDone: 0 })
@@ -43,7 +43,7 @@ describe('manual verification checklist', () => {
     expect(items.find((i) => i.key === 'tuition')?.status).toBe('confirmed')
   })
   it('confirming a fact with an official URL promotes the record', () => {
-    const patched = applyManualChecks(unverified, [check('ethiopian', 'yes')])
+    const patched = applyManualChecks(unverified, [check('ethiopian', 'yes'), check('entry', 'yes')])
     expect(assess(patched, NOW).verdict).toBe('verified')
     expect(patched.evidence.at(-1)?.addedBy).toBe('applicant')
   })

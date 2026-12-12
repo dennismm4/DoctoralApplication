@@ -123,7 +123,7 @@ describe('incomplete funding evidence', () => {
   })
   it('a resolved discrepancy does not', () => {
     const op = base({ discrepancies: [{ id: 'd', description: 'x', urls: [URL], resolved: true }] })
-    expect(assess(op, NOW).verdict).toBe('verified')
+    expect(assess(op, NOW, { entryMet: true }).verdict).toBe('verified')
   })
   it('a stale verification drops to potential', () => {
     expect(assess(base({ lastVerified: '2026-03-01' }), NOW).verdict).toBe('potential')

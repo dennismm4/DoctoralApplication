@@ -80,7 +80,7 @@ Evaluated in this order — the first that applies wins:
 | `expired` | Deadline passed (or no deadline and start date passed) | Archive |
 | `insufficient` | No official evidence at all, or ≥ 2 of 4 core facts (international, Ethiopian, international tuition, stipend provided) unconfirmed | Review queue |
 | `potential` | Any remaining gap: one core fact, stipend amount, duration, deadline evidence, admissions-only deadline, unresolved discrepancy, stale verification, fixture | Review queue |
-| `verified` | Everything confirmed by official evidence | **Primary results** |
+| `verified` | Every funding and nationality gate confirmed by official evidence, with an open deadline, no unresolved discrepancies or stale evidence, and the applicant has explicitly confirmed she meets the academic entry requirements | **Primary results** |
 
 ## Example: adding a record
 

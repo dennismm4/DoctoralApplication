@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { act } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
 import App from './App'
@@ -14,6 +14,7 @@ afterEach(() => {
   act(() => root?.unmount())
   el?.remove()
   localStorage.clear()
+  vi.useRealTimers()
 })
 
 function render(hash: string) {
@@ -47,6 +48,8 @@ describe('every page renders', () => {
 
 describe('result separation', () => {
   it('primary results contain only verified records', () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-10-15T12:00:00+03:00'))
     const t = render('#/find')
     expect(t).toMatch(/University of York/)
     expect(t).toMatch(/Gates Cambridge/)
@@ -80,6 +83,8 @@ describe('documents studio', () => {
   })
 
   it('Tailor my CV generates a reviewed draft from the approved master CV', async () => {
+    vi.useFakeTimers()
+    vi.setSystemTime(new Date('2026-10-15T12:00:00+03:00'))
     const profile = testProfile()
     localStorage.setItem('doctoral-compass:v1', JSON.stringify({ profile, masterCv: testMaster(profile) }))
     window.location.hash = '#/documents?op=gates-cambridge-2027&kind=cv&new=1'
@@ -89,7 +94,7 @@ describe('documents studio', () => {
       root = createRoot(el)
       root.render(<App />)
     })
-    await act(async () => { await new Promise((r) => setTimeout(r, 0)) })
+    await act(async () => { await vi.advanceTimersByTimeAsync(1) })
     const t = el.textContent ?? ''
     expect(window.location.hash).toMatch(/#\/documents\/[a-z0-9]+/)
     expect(t).toMatch(/Tailored CV/)

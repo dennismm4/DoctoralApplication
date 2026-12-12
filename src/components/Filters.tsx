@@ -4,7 +4,7 @@ import { useStore } from '../lib/store'
 import type { Assessed } from '../lib/useAssessed'
 import { Field, Input, Select } from './ui'
 
-export type Sort = 'match' | 'deadline' | 'relevance' | 'certainty' | 'verified'
+export type Sort = 'match' | 'destination' | 'deadline' | 'relevance' | 'certainty' | 'verified'
 
 export interface FilterState {
   q: string
@@ -63,8 +63,14 @@ export function useFiltered(items: Assessed[], f: FilterState): Assessed[] {
       return true
     })
     const dl = (x: Assessed) => x.a.deadline?.getTime() ?? Infinity
+    const destinationRank = (country: string) => {
+      const preferred = ['United Kingdom', 'Finland', 'Sweden', 'Norway', 'Denmark', 'Germany', 'Netherlands', 'Ireland', 'Switzerland', 'Austria']
+      const index = preferred.findIndex((name) => name.toLowerCase() === country.toLowerCase())
+      return index < 0 ? (country.toLowerCase() === 'canada' ? preferred.length + 1 : preferred.length) : index
+    }
     return list.sort((x, y) => {
-      if (f.sort === 'match') return y.match.score - x.match.score || dl(x) - dl(y)
+      if (f.sort === 'match') return y.match.score - x.match.score || destinationRank(x.op.country) - destinationRank(y.op.country) || dl(x) - dl(y)
+      if (f.sort === 'destination') return destinationRank(x.op.country) - destinationRank(y.op.country) || y.match.score - x.match.score || dl(x) - dl(y)
       if (f.sort === 'deadline') return dl(x) - dl(y)
       if (f.sort === 'relevance') return y.relevance - x.relevance || dl(x) - dl(y)
       if (f.sort === 'certainty') return y.a.fundingCertainty - x.a.fundingCertainty || dl(x) - dl(y)
@@ -88,7 +94,8 @@ export function FilterPanel({ items, f, set }: { items: Assessed[]; f: FilterSta
         <div className="grid grid-cols-2 gap-3 border-t border-line p-4 md:grid-cols-4">
           <Field label="Sort by">
             <Select value={f.sort} onChange={(e) => u('sort', e.target.value as Sort)}>
-              <option value="match">Match score</option>
+              <option value="match">Match score (destination as tie-break)</option>
+              <option value="destination">Preferred destinations</option>
               <option value="deadline">Deadline (soonest)</option>
               <option value="relevance">Relevance to my interests</option>
               <option value="certainty">Funding certainty</option>

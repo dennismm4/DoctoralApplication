@@ -40,7 +40,7 @@ describe('verdicts on the researched data (as of 12 Dec 2026)', () => {
     ['gates-cambridge-2027', 'expired'],
     ['warwick-chancellors-2027', 'expired'],
     ['leeds-esrc-wrdtp-2027', 'potential'],
-    ['cambridge-trust-international-2027', 'potential'],
+    ['cambridge-trust-international-2027', 'expired'],
     ['clarendon-2027', 'potential'],
     ['lse-phd-studentship-2027', 'potential'],
     ['manchester-pds-humanities-2027', 'potential'],

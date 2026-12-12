@@ -127,7 +127,7 @@ export default function Details() {
       )}
       {a.verdict === 'potential' && (
         <div className="mb-6">
-          <Callout tone="warn" title="Potential match — not confirmed">This is in the review queue. Use the verification checklist below; it moves to the verified results only when every gate fact is confirmed from an official page.</Callout>
+          <Callout tone="warn" title="Potential match — not confirmed">This is in the review queue. Use the checklist below; it moves to verified results only when every funding and nationality fact has official evidence and you confirm that you meet the academic entry requirements.</Callout>
         </div>
       )}
       {a.verdict === 'insufficient' && (

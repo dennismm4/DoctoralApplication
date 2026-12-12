@@ -83,7 +83,7 @@ export interface AssessOptions {
 /**
  * Core rule engine. Funding eligibility is a gate, never a score.
  *
- *   1. not-eligible  — nationality/residence/fee-status rules exclude her, or non-UK, or entry requirements not met
+ *   1. not-eligible  — nationality/residence/fee-status rules exclude her, or entry requirements not met
  *   2. shortfall     — self-funded, tuition-only, Home-fee-only, partial, or no stipend
  *   3. expired       — the deadline has passed
  *   4. insufficient  — two or more core facts lack official evidence, or no official source at all
@@ -174,7 +174,7 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
   } else if (op.stipend.amount == null) {
     add('warn', 'funding', 'A stipend is confirmed but the amount is not verified.')
   } else {
-    add('ok', 'funding', `Stipend £${op.stipend.amount.toLocaleString('en-GB')} ${op.stipend.frequency ?? ''}${op.stipend.rateYear ? ` (${op.stipend.rateYear} rate)` : ''}.`)
+    add('ok', 'funding', `Stipend ${new Intl.NumberFormat('en-GB', { style: 'currency', currency: op.stipend.currency || 'GBP', maximumFractionDigits: 0 }).format(op.stipend.amount)} ${op.stipend.frequency ?? ''}${op.stipend.rateYear ? ` (${op.stipend.rateYear} rate)` : ''}.`)
     gate.stipend = 'confirmed'
   }
 

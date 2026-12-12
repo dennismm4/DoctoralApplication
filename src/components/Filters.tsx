@@ -110,7 +110,7 @@ export function FilterPanel({ items, f, set }: { items: Assessed[]; f: FilterSta
               {years.map((y) => <option key={y}>{y}</option>)}
             </Select>
           </Field>
-          <Field label="Minimum stipend (£/yr)">
+          <Field label="Minimum stipend (annual, native currency)">
             <Input type="number" inputMode="numeric" min={0} step={500} value={f.minStipend} onChange={(e) => u('minStipend', e.target.value)} placeholder="e.g. 20000" />
           </Field>
           <Field label="Minimum funded duration">

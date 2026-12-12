@@ -1452,5 +1452,249 @@
     ],
     "verificationNotes": "Funding duration, stipend, full international tuition coverage, deadline, open-to-all-nationalities status and the Ethiopia-specific postgraduate entry threshold are supported by official university pages. The opportunity remains a review-queue item until Mahlet's MSc grade is checked and an SGSD supervisor confirms fit and support. The university expressly prohibits AI-generated content in application documents. The scholarship excludes visa/IHS and relocation costs.",
     "confidence": "medium"
+  },
+  {
+    "recordType": "researched",
+    "selectionCriteria": [
+      {
+        "text": "Relevant upper second-class honours degree (or equivalent), with international degrees assessed under UK ENIC; selection on eligibility and merit.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc"
+      }
+    ],
+    "department": "Open University Business School, Faculty of Business and Law",
+    "programme": "PhD in Business and Management via Grand Union ESRC DTP collaborative studentship",
+    "researchGroup": "Grand Union Doctoral Training Partnership",
+    "supervisors": [
+      {
+        "name": "Dr Carla Pereira",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "themes": [
+          "food security",
+          "food waste",
+          "food redistribution",
+          "supply chain management"
+        ]
+      },
+      {
+        "name": "Dr Nicoleta Tipi",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "themes": [
+          "operations management",
+          "supply chain management"
+        ]
+      },
+      {
+        "name": "Prof Francesca Calò",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "themes": [
+          "non-profit management",
+          "food systems"
+        ]
+      }
+    ],
+    "allowances": [
+      "Research expenses and individual skills training under UKRI student benefits"
+    ],
+    "extraCosts": {
+      "visa": "unknown",
+      "immigrationHealthSurcharge": "unknown",
+      "travel": "unknown",
+      "relocation": "unknown",
+      "dependants": "unknown",
+      "note": "The advert does not specify whether visa, Immigration Health Surcharge, relocation or dependant costs are covered."
+    },
+    "startNote": "October 2027.",
+    "minimumDegree": "Upper second-class honours degree in a relevant subject area or equivalent; overseas degrees assessed under UK ENIC. A Master's is not stated as mandatory for the studentship.",
+    "english": {
+      "requirement": "Applicants who are not British or Irish citizens must demonstrate English-language competency.",
+      "tests": []
+    },
+    "requiredDocuments": [
+      "Project proposal of 2,000–3,000 words",
+      "CV/resume",
+      "Degree certificates and English translations if needed",
+      "Proof of English-language competency for applicants who are not British or Irish",
+      "Completed Grand Union DTP ESRC Application Form 2027",
+      "Online university application"
+    ],
+    "proposalRequired": "yes",
+    "supervisorContactRequired": "unknown",
+    "separateScholarshipApplication": "yes",
+    "selectionStages": [
+      "University application and institutional assessment",
+      "Grand Union DTP funding assessment",
+      "Interview (scheduled for early February 2027)"
+    ],
+    "competitionNote": "International candidates may apply, but international studentships are capped at 30% of each cohort. The award is competitive and subject to ESRC residency and eligibility rules.",
+    "firstListed": "2026-12-12",
+    "discrepancies": [
+      {
+        "id": "international-fee-coverage",
+        "description": "The Open University vacancy says the studentship covers course fees, but does not specify whether this means the full international fee. The Grand Union DTP confirms international eligibility but does not resolve the fee-rate question on the pages reviewed.",
+        "urls": [
+          "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+          "https://www.granduniondtp.ac.uk/eligibility"
+        ],
+        "resolved": false
+      }
+    ],
+    "outstanding": [
+      "Ask the Open University Graduate School in writing whether the studentship pays the full international PhD fee for an Ethiopian applicant, including any difference above the Home fee rate.",
+      "Confirm the relevant ESRC pathway and that Mahlet's BSc Economics and MSc Project Management meet the subject and UK ENIC equivalence requirements.",
+      "Confirm the English-language evidence required for an Ethiopian applicant.",
+      "Important: the advert prohibits use of generative AI to write the research proposal or complete the application form. Any other generative-AI use must be declared at the end of the proposal. Mahlet must prepare the prohibited materials herself."
+    ],
+    "durationNote": "Expected 3.5 years full-time from October 2027; award length may vary with prior training and ESRC training requirements.",
+    "country": "United Kingdom",
+    "id": "open-university-surplus-food-redistribution-2027",
+    "title": "ESRC Grand Union DTP Collaborative Studentship — Surplus Food Redistribution and Local Food Networks (The Open University, 2027)",
+    "university": "The Open University",
+    "subjects": [
+      "Business and Management",
+      "Operations and Supply Chain Management",
+      "Development Studies",
+      "Food Systems",
+      "Social Sciences"
+    ],
+    "themes": [
+      "food security",
+      "food waste",
+      "food redistribution",
+      "supply chain management",
+      "operations management",
+      "non-profit management",
+      "food systems",
+      "organisational sustainability",
+      "development studies",
+      "community food networks",
+      "public policy"
+    ],
+    "programmeUrl": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+    "fundingUrl": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+    "scholarshipName": "Grand Union DTP ESRC Collaborative Studentship",
+    "fundingProvider": "Economic and Social Research Council via Grand Union Doctoral Training Partnership and The Open University",
+    "fundingModel": "dtp",
+    "eligibility": {
+      "international": "yes",
+      "ethiopian": "yes",
+      "restrictedTo": null,
+      "note": "The Open University advert explicitly welcomes Home and International applicants; Grand Union DTP confirms ESRC studentships are open to Home and International candidates, subject to a 30% international cap. Ethiopian nationality is not excluded by the published criteria."
+    },
+    "tuition": {
+      "coverage": "unknown",
+      "internationalFeeCoveredInFull": "unknown",
+      "note": "The vacancy states that course fees are covered, but does not specify whether the full international tuition fee is paid. Do not treat as fully funded for an Ethiopian applicant until the university confirms this in writing."
+    },
+    "stipend": {
+      "provided": "yes",
+      "amount": 21805,
+      "currency": "GBP",
+      "frequency": "per year",
+      "rateYear": "2026/27 advertised rate",
+      "note": "At least £21,805 per annum, pro-rata for part-time students, during the funded period."
+    },
+    "durationYears": 3.5,
+    "deadline": {
+      "date": "2027-01-06T23:59:00Z",
+      "type": "scholarship",
+      "timezone": "Europe/London",
+      "note": "Application closes 23:59 GMT on Wednesday 6 January 2027.",
+      "steps": [
+        {
+          "label": "Grand Union DTP collaborative studentship application deadline, 23:59 GMT",
+          "date": "2027-01-06T23:59:00Z",
+          "type": "scholarship"
+        }
+      ]
+    },
+    "startDate": "2027-10-01",
+    "entryRequirements": "Applicants must hold an upper second-class honours degree in a relevant subject area or equivalent; overseas degrees are assessed under the UK ENIC framework. The project welcomes backgrounds in operations and supply chain management, business and management of non-profit organisations, sustainability or food studies. A Master's is not listed as mandatory.",
+    "lastVerified": "2026-12-12T11:00:00+03:00",
+    "sources": [
+      {
+        "label": "The Open University — official vacancy and funding details",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc"
+      },
+      {
+        "label": "Grand Union DTP — project description",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network"
+      },
+      {
+        "label": "Grand Union DTP — eligibility",
+        "url": "https://www.granduniondtp.ac.uk/eligibility"
+      },
+      {
+        "label": "Grand Union DTP — FAQs",
+        "url": "https://www.granduniondtp.ac.uk/faqs"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "eligibility.international",
+        "claim": "The Open University vacancy states that funding is available for both Home and International applicants; the Grand Union DTP confirms ESRC studentships are open to Home and International candidates, subject to a 30% cap.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "eligibility.ethiopian",
+        "claim": "The vacancy accepts International applicants and requires non-British/Irish applicants to provide English-language competency; no nationality exclusion is stated. Ethiopian applicants are therefore included within the international applicant pool, subject to the cohort cap and all other criteria.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "stipend",
+        "claim": "The studentship provides a stipend of at least £21,805 per annum, pro-rata for part-time students.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "duration",
+        "claim": "The collaborative studentship is expected to be funded for 3.5 years from October 2027, with length potentially varying by prior training and ESRC training requirements.",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "deadline",
+        "claim": "The application deadline is 23:59 GMT on 6 January 2027.",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "entry",
+        "claim": "Applicants must hold an upper second-class honours degree in a relevant subject area; degrees from outside the UK are assessed under the UK ENIC framework.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "english",
+        "claim": "Applicants who are not British or Irish citizens must demonstrate English-language competency.",
+        "url": "https://university.open.ac.uk/employment/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network-esrc",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "separateApplication",
+        "claim": "The admissions process has an institutional assessment followed by a separate Grand Union DTP funding assessment; the application requires a completed DTP ESRC Application Form alongside the university application.",
+        "url": "https://www.granduniondtp.ac.uk/towards-self-sustaining-surplus-food-redistribution-through-collaborative-local-food-network",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T11:00:00+03:00",
+        "addedBy": "researcher"
+      }
+    ],
+    "verificationNotes": "The project is a strong subject match and the official vacancy confirms international applicants, an annual stipend and an expected 3.5-year award. The full international fee is not confirmed; this is the decisive funding gate and the record must remain in the review queue until the Open University confirms the international fee is paid in full. International awards are capped at 30%. The advert prohibits generative AI for the research proposal and application form.",
+    "confidence": "medium"
   }
 ]

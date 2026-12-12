@@ -50,6 +50,8 @@ describe('result separation', () => {
   it('primary results contain only verified records', () => {
     vi.useFakeTimers()
     vi.setSystemTime(new Date('2026-10-15T12:00:00+03:00'))
+    const checks = Object.fromEntries(['york-esrc-wrdtp-2027', 'gates-cambridge-2027', 'warwick-chancellors-2027'].map((id) => [id, [{ key: 'entry', value: 'yes', url: 'https://www.example.ac.uk/entry', note: 'Academic requirements checked', checkedAt: '2026-10-15T12:00:00Z' }]]))
+    localStorage.setItem('doctoral-compass:v1', JSON.stringify({ checks }))
     const t = render('#/find')
     expect(t).toMatch(/University of York/)
     expect(t).toMatch(/Gates Cambridge/)
@@ -67,7 +69,10 @@ describe('result separation', () => {
       'doctoral-compass:v1',
       JSON.stringify({
         checks: {
-          'leeds-esrc-wrdtp-2027': [{ key: 'tuition', value: 'yes', url: 'https://phd.leeds.ac.uk/example-written-confirmation', note: 'Doctoral College email', checkedAt: '2026-10-14T18:00:00Z' }],
+          'leeds-esrc-wrdtp-2027': [
+            { key: 'tuition', value: 'yes', url: 'https://phd.leeds.ac.uk/example-written-confirmation', note: 'Doctoral College email', checkedAt: '2026-10-14T18:00:00Z' },
+            { key: 'entry', value: 'yes', url: 'https://www.leeds.ac.uk/entry', note: 'Academic requirements checked', checkedAt: '2026-10-14T18:00:00Z' },
+          ],
         },
       }),
     )

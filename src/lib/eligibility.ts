@@ -88,7 +88,7 @@ export interface AssessOptions {
  *   3. expired       — the deadline has passed
  *   4. insufficient  — two or more core facts lack official evidence, or no official source at all
  *   5. potential     — one or more facts still need confirming (or a discrepancy / stale verification)
- *   6. verified      — every gate fact confirmed by official evidence
+ *   6. verified      — every award gate confirmed by official evidence and applicant-specific academic eligibility confirmed
  *
  * A "yes" without official evidence counts as unknown. Labels like "fully funded" in a title are ignored.
  */
@@ -104,6 +104,8 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
   }
   if (op.eligibility.restrictedTo) block('eligibility', `Restricted to: ${op.eligibility.restrictedTo}.`)
   if (opts.entryMet === false) block('academic', 'You recorded that you do not meet the academic entry requirements.')
+  else if (opts.entryMet === true) add('ok', 'academic', 'You confirmed that you meet the academic entry requirements.')
+  else add('warn', 'academic', 'Your academic entry eligibility has not yet been confirmed against the university\'s requirements for Ethiopia.')
 
   const intl = evidenced(op.eligibility.international, op, 'eligibility.international')
   const eth = evidenced(op.eligibility.ethiopian, op, 'eligibility.ethiopian')

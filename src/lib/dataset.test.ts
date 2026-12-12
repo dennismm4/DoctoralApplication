@@ -6,7 +6,7 @@ import type { Opportunity } from '../types'
 import { assess } from './eligibility'
 import { validateDataset } from './validate'
 
-const NOW = new Date('2026-10-14T18:00:00Z')
+const NOW = new Date('2026-12-12T10:00:00Z')
 const all = [...active, ...archived] as Opportunity[]
 const verdict = (id: string) => assess(all.find((o) => o.id === id)!, NOW).verdict
 
@@ -34,21 +34,23 @@ describe('datasets', () => {
   })
 })
 
-describe('verdicts on the researched data (as of 14 Oct 2026)', () => {
+describe('verdicts on the researched data (as of 12 Dec 2026)', () => {
   it.each([
-    ['york-esrc-wrdtp-2027', 'verified'],
-    ['gates-cambridge-2027', 'verified'],
-    ['warwick-chancellors-2027', 'verified'],
+    ['york-esrc-wrdtp-2027', 'expired'],
+    ['gates-cambridge-2027', 'expired'],
+    ['warwick-chancellors-2027', 'expired'],
     ['leeds-esrc-wrdtp-2027', 'potential'],
-    ['cambridge-trust-international-2027', 'potential'],
+    ['cambridge-trust-international-2027', 'expired'],
     ['clarendon-2027', 'potential'],
     ['lse-phd-studentship-2027', 'potential'],
     ['manchester-pds-humanities-2027', 'potential'],
     ['mgs-esrc-dtp-2027', 'insufficient'],
-    ['sgsss-edinburgh-2027', 'insufficient'],
+    ['sgsss-edinburgh-2027', 'expired'],
     ['commonwealth-phd-2027', 'not-eligible'],
     ['stirling-sgsss-2026', 'shortfall'],
     ['edinburgh-economics-cra-2026', 'expired'],
     ['ukfs-cdt-food-systems', 'expired'],
+    ['standrews-sgsd-phd-scholarship-2027', 'potential'],
+    ['open-university-surplus-food-redistribution-2027', 'potential'],
   ])('%s → %s', (id, expected) => expect(verdict(id)).toBe(expected))
 })

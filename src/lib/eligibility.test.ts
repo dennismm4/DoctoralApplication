@@ -6,9 +6,21 @@ const NOW = new Date('2026-10-14T12:00:00Z')
 const URL = 'https://www.example.ac.uk/funding'
 describe('verified fully funded and eligible', () => {
   it('requires every gate fact with official evidence', () => {
-    const a = assess(base(), NOW)
+    const a = assess(base(), NOW, { entryMet: true })
     expect(a.verdict).toBe('verified')
     expect(isPrimary(a)).toBe(true)
+  })
+})
+
+describe('applicant-specific academic eligibility', () => {
+  it('keeps an opportunity in review until the applicant confirms she meets the entry requirements', () => {
+    const a = assess(base(), NOW)
+    expect(a.verdict).toBe('potential')
+    expect(a.reasons.some((r) => /academic entry eligibility has not yet been confirmed/.test(r.text))).toBe(true)
+    expect(isReview(a)).toBe(true)
+  })
+  it('allows verification after the applicant confirms academic eligibility', () => {
+    expect(assess(base(), NOW, { entryMet: true }).verdict).toBe('verified')
   })
 })
 
@@ -48,7 +60,7 @@ describe('Ethiopian eligibility', () => {
   })
   it('allows institutions outside the UK when all funding and eligibility gates are met', () => {
     const op = base({ country: 'Finland', stipend: { provided: 'yes', amount: 3200, currency: 'EUR', frequency: 'per month', rateYear: '2026', note: '' } })
-    expect(assess(op, NOW).verdict).toBe('verified')
+    expect(assess(op, NOW, { entryMet: true }).verdict).toBe('verified')
   })
 })
 
@@ -65,7 +77,7 @@ describe('international tuition coverage', () => {
     expect(assess(base({ tuition: { coverage: 'unknown', internationalFeeCoveredInFull: 'no', note: '' } }), NOW).verdict).toBe('shortfall')
   })
   it('Home fee + evidenced university waiver → verified', () => {
-    expect(assess(base({ tuition: { coverage: 'home-plus-waiver', internationalFeeCoveredInFull: 'yes', note: '' } }), NOW).verdict).toBe('verified')
+    expect(assess(base({ tuition: { coverage: 'home-plus-waiver', internationalFeeCoveredInFull: 'yes', note: '' } }), NOW, { entryMet: true }).verdict).toBe('verified')
   })
   it('Home fee + unconfirmed waiver (typical UKRI DTP) → potential, never verified', () => {
     const a = assess(base({ tuition: { coverage: 'home-plus-waiver', internationalFeeCoveredInFull: 'unknown', note: '' } }), NOW)
@@ -111,7 +123,7 @@ describe('incomplete funding evidence', () => {
   })
   it('a resolved discrepancy does not', () => {
     const op = base({ discrepancies: [{ id: 'd', description: 'x', urls: [URL], resolved: true }] })
-    expect(assess(op, NOW).verdict).toBe('verified')
+    expect(assess(op, NOW, { entryMet: true }).verdict).toBe('verified')
   })
   it('a stale verification drops to potential', () => {
     expect(assess(base({ lastVerified: '2026-03-01' }), NOW).verdict).toBe('potential')
@@ -126,7 +138,7 @@ describe('expired deadlines', () => {
     expect(assess(base({ deadline: { date: '2026-10-01T12:00:00Z', type: 'scholarship', timezone: null, note: '', steps: [] } }), NOW).verdict).toBe('expired')
   })
   it('a deadline later today is still open', () => {
-    const a = assess(base({ deadline: { date: '2026-10-14T16:00:00Z', type: 'scholarship', timezone: null, note: '', steps: [] } }), NOW)
+    const a = assess(base({ deadline: { date: '2026-10-14T16:00:00Z', type: 'scholarship', timezone: null, note: '', steps: [] } }), NOW, { entryMet: true })
     expect(a.verdict).toBe('verified')
     expect(a.daysToDeadline).toBe(1)
   })

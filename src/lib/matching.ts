@@ -67,7 +67,7 @@ export function scoreMatch(p: Profile, op: Opportunity, a: Assessment, ctx: Matc
 
   // Stipend + duration (10)
   const stip = (a.gate.stipend === 'confirmed' ? 6 : 0) + (a.gate.duration === 'confirmed' ? 4 : 0)
-  push({ key: 'stipend', label: 'Stipend and duration', points: stip, max: 10, note: [op.stipend.amount ? `£${op.stipend.amount.toLocaleString('en-GB')}/${op.stipend.frequency === 'per month' ? 'month' : 'yr'}` : 'amount unconfirmed', op.durationYears ? `${op.durationYears} yrs` : 'duration unconfirmed'].join(' · ') })
+  push({ key: 'stipend', label: 'Stipend and duration', points: stip, max: 10, note: [op.stipend.amount ? `${new Intl.NumberFormat('en-GB', { style: 'currency', currency: op.stipend.currency || 'GBP', maximumFractionDigits: 0 }).format(op.stipend.amount)}/${op.stipend.frequency === 'per month' ? 'month' : 'yr'}` : 'amount unconfirmed', op.durationYears ? `${op.durationYears} yrs` : 'duration unconfirmed'].join(' · ') })
 
   // Deadline status (10) + preparation time (10)
   const prepDays = estimatePrepDays(op, p)

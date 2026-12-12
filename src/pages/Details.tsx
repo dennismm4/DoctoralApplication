@@ -228,7 +228,7 @@ export default function Details() {
                   <div className="mt-1 text-muted">{op.tuition.note}</div>
                 </Row>
                 <Row k="Stipend">
-                  {op.stipend.amount != null ? <span className="font-medium tabular">£{op.stipend.amount.toLocaleString('en-GB')} {op.stipend.frequency}{op.stipend.rateYear && ` (${op.stipend.rateYear})`}</span> : <TriText value={op.stipend.provided === 'yes' ? 'unknown' : op.stipend.provided} unknown="Amount not verified" no="No stipend" />}
+                  {op.stipend.amount != null ? <span className="font-medium tabular">{new Intl.NumberFormat('en-GB', { style: 'currency', currency: op.stipend.currency || 'GBP', maximumFractionDigits: 0 }).format(op.stipend.amount)} {op.stipend.frequency}{op.stipend.rateYear && ` (${op.stipend.rateYear})`}</span> : <TriText value={op.stipend.provided === 'yes' ? 'unknown' : op.stipend.provided} unknown="Amount not verified" no="No stipend" />}
                   {op.stipend.note && <div className="mt-1 text-muted">{op.stipend.note}</div>}
                 </Row>
                 <Row k="Funded duration">{op.durationYears != null ? `${op.durationYears} years` : <TriText value="unknown" />}{op.durationNote && <div className="mt-1 text-muted">{op.durationNote}</div>}</Row>
@@ -240,12 +240,12 @@ export default function Details() {
               <dl>
                 <Row k="Visa application fee"><TriText value={op.extraCosts.visa} yes="Covered" no="Not covered" /></Row>
                 <Row k="Immigration Health Surcharge"><TriText value={op.extraCosts.immigrationHealthSurcharge} yes="Covered" no="Not covered" /></Row>
-                <Row k="Travel to the UK"><TriText value={op.extraCosts.travel} yes="Covered" no="Not covered" /></Row>
+                <Row k="Travel to host country"><TriText value={op.extraCosts.travel} yes="Covered" no="Not covered" /></Row>
                 <Row k="Relocation / deposits"><TriText value={op.extraCosts.relocation} yes="Covered" no="Not covered" /></Row>
                 <Row k="Dependants"><TriText value={op.extraCosts.dependants} yes="Covered" no="Not covered" /></Row>
               </dl>
               {op.extraCosts.note && <p className="mt-2 text-sm text-muted">{op.extraCosts.note}</p>}
-              <p className="mt-2 text-xs text-muted">Check current UK visa and IHS fees on gov.uk before budgeting.</p>
+              <p className="mt-2 text-xs text-muted">Check the host country's current visa, residence-permit and health-insurance charges before budgeting.</p>
             </Card>
           </section>
 
@@ -353,7 +353,7 @@ export default function Details() {
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-[11px] text-muted">Items marked “typical” are common UK requirements — confirm on the official page.</p>
+            <p className="mt-3 text-[11px] text-muted">Items marked “typical” are common international PhD requirements — confirm on the official page.</p>
           </Card>
 
           <Card className="p-5">

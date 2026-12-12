@@ -46,8 +46,9 @@ describe('Ethiopian eligibility', () => {
   it('recording that she does not meet entry requirements makes it not eligible', () => {
     expect(assess(base(), NOW, { entryMet: false }).verdict).toBe('not-eligible')
   })
-  it('excludes non-UK institutions', () => {
-    expect(assess(base({ country: 'Ireland' }), NOW).verdict).toBe('not-eligible')
+  it('allows institutions outside the UK when all funding and eligibility gates are met', () => {
+    const op = base({ country: 'Finland', stipend: { provided: 'yes', amount: 3200, currency: 'EUR', frequency: 'per month', rateYear: '2026', note: '' } })
+    expect(assess(op, NOW).verdict).toBe('verified')
   })
 })
 

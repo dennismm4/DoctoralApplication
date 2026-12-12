@@ -40,7 +40,7 @@ export default function Dashboard() {
   return (
     <>
       <PageHeader eyebrow="Overview" title={profile.fullName.value ? `Welcome, ${profile.fullName.value.split(' ')[0]}` : 'Your doctoral search'}>
-        UK-only PhD funding for an Ethiopian applicant. An opportunity counts as verified only when official pages confirm eligibility, the full international fee, a stipend, the duration and an open deadline.
+        Fully funded PhD opportunities across Finland, the UK and wider Europe for an Ethiopian applicant. An opportunity counts as verified only when official pages confirm eligibility, the full international fee, a stipend, the duration and an open deadline.
       </PageHeader>
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6">

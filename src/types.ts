@@ -102,7 +102,7 @@ export interface Opportunity {
   stipend: {
     provided: Tri
     amount: number | null
-    currency: 'GBP'
+    currency: string
     frequency: 'per year' | 'per month' | null
     rateYear: string | null
     note: string

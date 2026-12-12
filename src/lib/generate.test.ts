@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest'
 import data from '../data/opportunities.json'
+import archived from '../data/archive.json'
 import type { Opportunity, TopicProposal } from '../types'
 import { generateConceptNote, suggestTopics, verifiedFacts } from './generate'
 import { defaultProfile } from './profile'
 import { validateOpportunity } from './validate'
 
-const op = (data as Opportunity[]).find((o) => o.id === 'york-esrc-wrdtp-2027')!
+const op = ([...data, ...archived] as Opportunity[]).find((o) => o.id === 'york-esrc-wrdtp-2027')!
 
 describe('verified facts', () => {
   it('unverified entries are never used', () => {

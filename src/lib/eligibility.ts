@@ -8,8 +8,8 @@ export const STALE_DAYS = 120
 /* ---------------- Dates ---------------- */
 
 /**
- * Parse a deadline. Date-only strings ("2026-12-04") mean the end of that day in UK time
- * (GMT in winter, BST between the last Sundays of March and October).
+ * Parse a deadline. Date-only strings retain the legacy UK end-of-day convention.
+ * International records should use an explicit ISO timestamp with their local timezone offset.
  */
 export function parseDeadline(value: string | null | undefined): Date | null {
   if (!value) return null
@@ -83,7 +83,7 @@ export interface AssessOptions {
 /**
  * Core rule engine. Funding eligibility is a gate, never a score.
  *
- *   1. not-eligible  — nationality/residence/fee-status rules exclude her, or non-UK, or entry requirements not met
+ *   1. not-eligible  — nationality/residence/fee-status rules exclude her, or entry requirements not met
  *   2. shortfall     — self-funded, tuition-only, Home-fee-only, partial, or no stipend
  *   3. expired       — the deadline has passed
  *   4. insufficient  — two or more core facts lack official evidence, or no official source at all
@@ -102,7 +102,6 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
     add('block', cat, text)
     if (cat === 'eligibility' || cat === 'academic') notEligible = true
   }
-  if (op.country.trim().toLowerCase() !== 'united kingdom') block('eligibility', `Not a UK institution (${op.country}).`)
   if (op.eligibility.restrictedTo) block('eligibility', `Restricted to: ${op.eligibility.restrictedTo}.`)
   if (opts.entryMet === false) block('academic', 'You recorded that you do not meet the academic entry requirements.')
 
@@ -174,7 +173,7 @@ export function assess(op: Opportunity, now: Date = new Date(), opts: AssessOpti
   } else if (op.stipend.amount == null) {
     add('warn', 'funding', 'A stipend is confirmed but the amount is not verified.')
   } else {
-    add('ok', 'funding', `Stipend £${op.stipend.amount.toLocaleString('en-GB')} ${op.stipend.frequency ?? ''}${op.stipend.rateYear ? ` (${op.stipend.rateYear} rate)` : ''}.`)
+    add('ok', 'funding', `Stipend ${new Intl.NumberFormat('en-GB', { style: 'currency', currency: op.stipend.currency || 'GBP', maximumFractionDigits: 0 }).format(op.stipend.amount)} ${op.stipend.frequency ?? ''}${op.stipend.rateYear ? ` (${op.stipend.rateYear} rate)` : ''}.`)
     gate.stipend = 'confirmed'
   }
 

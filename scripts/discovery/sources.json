@@ -319,10 +319,11 @@
         "https://www.aalto.fi/en/open-positions",
         "https://www.utu.fi/en/university/jobs",
         "https://www.tuni.fi/en/about-us/come-work-us/open-positions",
-        "https://www.uef.fi/en/open-positions"
+        "https://www.uef.fi/en/open-positions",
+        "https://www.tuni.fi/en/tau/work-with-us/open-positions"
       ],
       "linkedRecordIds": [],
-      "knownConstraints": "Monitor salaried Doctoral Researcher / Doctoral Student employment vacancies. Admission-only places and tuition waivers do not meet the fully funded requirement. Verify salary, employment period, degree eligibility and English-language requirements per vacancy.",
+      "knownConstraints": "Monitor salaried Doctoral Researcher / Doctoral Student employment vacancies at Finnish universities. Admission-only places and tuition waivers do not meet the fully funded requirement. Verify salary, employment period, degree eligibility and English-language requirements per vacancy.",
       "status": "monitor"
     },
     {
@@ -352,6 +353,130 @@
       "linkedRecordIds": [],
       "knownConstraints": "Add saved-search URLs here to surface project leads. Aggregator pages are NEVER accepted as evidence: every lead must be verified on the university or funder's own page.",
       "status": "lead"
+    },
+    {
+      "id": "sweden-doctoral-vacancies",
+      "name": "Swedish university doctoral vacancies (Lund University and Karolinska Institutet)",
+      "provider": "Swedish universities",
+      "category": "sweden-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.lunduniversity.lu.se/vacancies",
+        "https://ki.se/en/about-ki/jobs-at-ki/available-positions-at-ki"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official university vacancy pages. Search doctoral student / doktorand roles. Verify that the post is salaried or otherwise fully funded, the contract period, international eligibility, academic entry requirements and subject fit. A doctoral admission place without salary or complete funding is not eligible.",
+      "status": "monitor"
+    },
+    {
+      "id": "norway-doctoral-vacancies",
+      "name": "University of Oslo academic vacancies",
+      "provider": "University of Oslo",
+      "category": "norway-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.uio.no/english/about/jobs/"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official employer vacancies. Identify PhD Research Fellow / stipendiat roles and verify salary, employment percentage, contract length, international eligibility and doctoral admission requirements. Listing pages are discovery leads only.",
+      "status": "monitor"
+    },
+    {
+      "id": "denmark-doctoral-vacancies",
+      "name": "University of Copenhagen PhD positions",
+      "provider": "University of Copenhagen",
+      "category": "denmark-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://employment.ku.dk/phd/"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official PhD vacancy board. Verify each fellowship's salary/employment terms, duration, international applicant eligibility, doctoral admission and research fit.",
+      "status": "monitor"
+    },
+    {
+      "id": "germany-phdgermany",
+      "name": "DAAD PhDGermany doctoral position database",
+      "provider": "German Academic Exchange Service (DAAD)",
+      "category": "germany-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.daad.de/en/studying-in-germany/phd-studies-research/finding-a-phd-position/"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official DAAD discovery database. Open the host institution's own advert and verify the employment or scholarship funding, full international tuition/fees where applicable, stipend or salary, duration, nationality eligibility and entry requirements. DAAD listing alone is not proof of funding.",
+      "status": "monitor"
+    },
+    {
+      "id": "ireland-doctoral-vacancies",
+      "name": "Trinity College Dublin research and PhD vacancies",
+      "provider": "Trinity College Dublin",
+      "category": "ireland-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.tcd.ie/engineering/about-us/vacancies/",
+        "https://www.tcd.ie/scss/vacancies/"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official school vacancy pages. Check the individual project advert for stipend/salary, tuition coverage at the international rate, duration and whether applicants of all nationalities can apply. A studentship label alone is insufficient.",
+      "status": "monitor"
+    },
+    {
+      "id": "switzerland-doctoral-vacancies",
+      "name": "University of Zurich doctoral and PhD vacancies",
+      "provider": "University of Zurich",
+      "category": "switzerland-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://jobs.uzh.ch/job-vacancies"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official university employment portal. Verify salary or stipend, contract percentage and duration, doctoral enrolment costs/fees, international eligibility and research fit. Do not assume that part-time employment fully supports a PhD.",
+      "status": "monitor"
+    },
+    {
+      "id": "austria-doctoral-vacancies",
+      "name": "University of Vienna predoctoral and doctoral vacancies",
+      "provider": "University of Vienna",
+      "category": "austria-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://jobs.univie.ac.at/"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Official university job portal. Verify employment percentage, collective-agreement salary, contract duration, doctoral admission, international eligibility and whether the position supports the full doctoral period.",
+      "status": "monitor"
+    },
+    {
+      "id": "canada-conditional-doctoral-funding",
+      "name": "Canadian doctoral funding (conditional international-funding review)",
+      "provider": "UBC, McGill and University of Toronto",
+      "category": "canada-conditional-doctoral-funding",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 30,
+      "urls": [
+        "https://www.grad.ubc.ca/awards/minimum-funding-policy-phd-students",
+        "https://www.mcgill.ca/gps/funding/intl",
+        "https://www.ims.utoronto.ca/international-supervision-funding-awards"
+      ],
+      "linkedRecordIds": [],
+      "knownConstraints": "Canada is conditional, not a general destination priority. These institutional pages are funding-policy leads only. Add an individual opportunity only when the specific programme or supervisor confirms in writing that an Ethiopian/international applicant is eligible, international tuition and mandatory fees are fully covered, a living stipend remains after tuition, and the package lasts for the stated funded period. Exclude domestic-only awards, tuition waivers without living support, funding averages, uncertain supervisor promises and self-funded admission.",
+      "status": "monitor"
     }
   ]
 }

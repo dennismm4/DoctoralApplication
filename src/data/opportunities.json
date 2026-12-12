@@ -1470,7 +1470,7 @@
         "addedBy": "researcher"
       },
       {
-        "field": "supervisor",
+        "field": "supervisorContact",
         "claim": "Dr Lydia Cole is the named lead for the staff-led project on co-designing a just transition in Malaysia's agricultural landscapes and is accepting postgraduate research students; her profile lists research on tropical ecosystems, agricultural expansion, and sustainable land management.",
         "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/people/lesc1",
         "sourceType": "official",
@@ -1728,7 +1728,7 @@
         "addedBy": "researcher"
       },
       {
-        "field": "residency",
+        "field": "entry",
         "claim": "All study undertaken as part of the ESRC award must be carried out within the UK, except integral overseas fieldwork, conferences and training; students must reside close to the registering university.",
         "url": "https://www.granduniondtp.ac.uk/eligibility",
         "sourceType": "official",

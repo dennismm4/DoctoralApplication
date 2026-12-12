@@ -364,9 +364,12 @@
       "cadenceDays": 14,
       "urls": [
         "https://www.lunduniversity.lu.se/vacancies",
-        "https://ki.se/en/about-ki/jobs-at-ki/available-positions-at-ki"
+        "https://ki.se/en/about-ki/jobs-at-ki/available-positions-at-ki",
+        "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:39/apply:1"
       ],
-      "linkedRecordIds": [],
+      "linkedRecordIds": [
+        "lund-circular-economy-policy-2027"
+      ],
       "knownConstraints": "Official university vacancy pages. Search doctoral student / doktorand roles. Verify that the post is salaried or otherwise fully funded, the contract period, international eligibility, academic entry requirements and subject fit. A doctoral admission place without salary or complete funding is not eligible.",
       "status": "monitor"
     },
@@ -476,6 +479,23 @@
       ],
       "linkedRecordIds": [],
       "knownConstraints": "Canada is conditional, not a general destination priority. These institutional pages are funding-policy leads only. Add an individual opportunity only when the specific programme or supervisor confirms in writing that an Ethiopian/international applicant is eligible, international tuition and mandatory fees are fully covered, a living stipend remains after tuition, and the package lasts for the stated funded period. Exclude domestic-only awards, tuition waivers without living support, funding averages, uncertain supervisor promises and self-funded admission.",
+      "status": "monitor"
+    },
+    {
+      "id": "utrecht-university-doctoral-vacancies",
+      "name": "Utrecht University doctoral and PhD employment vacancies",
+      "provider": "Utrecht University",
+      "category": "netherlands-doctoral-jobs",
+      "kind": "official",
+      "enabled": true,
+      "cadenceDays": 14,
+      "urls": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "linkedRecordIds": [
+        "utrecht-africa-water-food-energy-governance-2027"
+      ],
+      "knownConstraints": "Official university vacancy source. Monitor salaried PhD candidate roles. Verify academic discipline requirements, salary, contract duration and extension conditions, international and Ethiopian eligibility, doctoral programme fees, visa support and application deadline for each individual vacancy.",
       "status": "monitor"
     }
   ]

@@ -1213,5 +1213,234 @@
     ],
     "verificationNotes": "Strong thematic match to food security, African food-water-energy systems, governance and policy. The vacancy is a salaried PhD employment position with a stated monthly salary, holiday pay and benefits. It is retained in the review queue, not the verified fully funded results, because the vacancy does not explicitly confirm tuition/programme fee treatment or Ethiopian nationality eligibility. Academic fit is uncertain: the required Master's disciplines do not explicitly list project management or economics, and relevant knowledge of the water-energy-food nexus/energy justice is required. The first year is conditional, with extension to four years after successful assessment.",
     "confidence": "medium"
+  },
+  {
+    "recordType": "researched",
+    "selectionCriteria": [
+      {
+        "text": "Academic track record and relevant experience; fit to proposed research. Student-led proposals must be approved by the named supervisor and reviewed for feasibility.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/"
+      }
+    ],
+    "department": "School of Geography and Sustainable Development",
+    "programme": "PhD in Geography or Sustainable Development (student-led or staff-led proposal)",
+    "researchGroup": "School of Geography and Sustainable Development",
+    "supervisors": [],
+    "allowances": [
+      "Research and Training Support Grant: £750 per year",
+      "Paid teaching opportunities may be available separately"
+    ],
+    "extraCosts": {
+      "visa": "no",
+      "immigrationHealthSurcharge": "no",
+      "travel": "no",
+      "relocation": "no",
+      "dependants": "no",
+      "note": "The scholarship does not cover visa fees, Immigration Health Surcharge, IELTS fees or relocation travel. The stipend is intended for the scholarship holder and is not sufficient for dependants."
+    },
+    "startNote": "Preferred start 27 September/October 2027.",
+    "minimumDegree": "For applicants normally resident in Ethiopia: a Master's degree from an accredited institution with an overall mark of B+ or GPA 3.5; the proposed research must also meet School-specific requirements.",
+    "english": {
+      "requirement": "School of Geography and Sustainable Development postgraduate research applicants are subject to English Language Profile 6-D (direct entry). Evidence may be submitted later if not available at application.",
+      "tests": [
+        "IELTS",
+        "other accepted tests"
+      ]
+    },
+    "requiredDocuments": [
+      "Statement of purpose / covering letter",
+      "Academic CV",
+      "Transcripts and degree certificates",
+      "Two-page research proposal (student-led proposal) or the unedited staff-led project proposal",
+      "Academic writing sample in English",
+      "Two referees",
+      "English-language evidence"
+    ],
+    "proposalRequired": "yes",
+    "supervisorContactRequired": "yes",
+    "separateScholarshipApplication": "no",
+    "selectionStages": [
+      "Identify and secure support from a School supervisor",
+      "Submit central research-programme application and select SGSD Scholarship Competitions 2026-2027 in the funding section",
+      "School nomination",
+      "School panel review",
+      "Online interview for shortlisted candidates"
+    ],
+    "competitionNote": "Two scholarships are available. Applicants are assessed on academic track record, relevant experience and fit; student-led proposals require supervisor approval.",
+    "firstListed": "2026-12-12",
+    "discrepancies": [],
+    "outstanding": [
+      "Confirm Mahlet's MSc final grade meets the Ethiopia-specific B+ / GPA 3.5 threshold or obtain written confirmation of equivalence.",
+      "Identify an SGSD supervisor willing to support a proposal on food systems, supply chains, sustainability or development.",
+      "Confirm that the proposed topic is within the School's remit and agree the teaching contribution described in the application.",
+      "Check the English Profile 6-D requirement against Mahlet's prior education and available evidence."
+    ],
+    "durationNote": "3.5 years (pro-rata).",
+    "country": "United Kingdom",
+    "id": "standrews-sgsd-phd-scholarship-2027",
+    "title": "SGSD PhD Scholarship Competition 2026–2027 (University of St Andrews)",
+    "university": "University of St Andrews",
+    "subjects": [
+      "Geography",
+      "Sustainable Development",
+      "Environmental Policy",
+      "Social Sciences"
+    ],
+    "themes": [
+      "sustainability",
+      "food systems",
+      "food security",
+      "supply chain management",
+      "agricultural landscapes",
+      "smallholder livelihoods",
+      "climate resilience",
+      "development studies",
+      "environmental policy",
+      "organisational sustainability"
+    ],
+    "programmeUrl": "https://www.st-andrews.ac.uk/study/postgraduate-research/entry/",
+    "fundingUrl": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+    "scholarshipName": "School of Geography and Sustainable Development PhD Scholarship Competition",
+    "fundingProvider": "University of St Andrews School of Geography and Sustainable Development and Handsel Tuition Fee Scholarship scheme",
+    "fundingModel": "scholarship",
+    "eligibility": {
+      "international": "yes",
+      "ethiopian": "yes",
+      "restrictedTo": null,
+      "note": "The competition explicitly pays tuition fees at either the Home or international rate. St Andrews publishes country-specific entry requirements for applicants normally resident in Ethiopia; those applicants must meet the stated Master's grade threshold."
+    },
+    "tuition": {
+      "coverage": "full-international",
+      "internationalFeeCoveredInFull": "yes",
+      "note": "The official competition page explicitly confirms payment of tuition fees whether Home or international."
+    },
+    "stipend": {
+      "provided": "yes",
+      "amount": 20467,
+      "currency": "GBP",
+      "frequency": "per year",
+      "rateYear": "2026-2027 advertised rate",
+      "note": "Annual stipend currently stated as £20,467."
+    },
+    "durationYears": 3.5,
+    "deadline": {
+      "date": "2027-02-24T17:00:00Z",
+      "type": "scholarship",
+      "timezone": "Europe/London",
+      "note": "Closing date 24 February 2027 at 5pm UK time.",
+      "steps": [
+        {
+          "label": "SGSD scholarship competition application deadline, 5pm UK",
+          "date": "2027-02-24T17:00:00Z",
+          "type": "scholarship"
+        }
+      ]
+    },
+    "startDate": "2027-09-27",
+    "entryRequirements": "For applicants normally resident in Ethiopia, the university's country page states that postgraduate candidates are expected to hold a Master's degree from an accredited institution with an overall mark of B+ or GPA 3.5. The proposed research must fit the School of Geography and Sustainable Development. Student-led applicants must secure a supervisor's support.",
+    "lastVerified": "2026-12-12T10:45:00+03:00",
+    "sources": [
+      {
+        "label": "University of St Andrews — SGSD PhD Scholarship Competitions 2026–2027",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/"
+      },
+      {
+        "label": "University of St Andrews — Ethiopia entry requirements",
+        "url": "https://www.st-andrews.ac.uk/subjects/entry/ethiopia/"
+      },
+      {
+        "label": "University of St Andrews — postgraduate research entry requirements",
+        "url": "https://www.st-andrews.ac.uk/study/postgraduate-research/entry/"
+      },
+      {
+        "label": "University of St Andrews — postgraduate English requirements",
+        "url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/postgraduate/"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "eligibility.international",
+        "claim": "The scholarship competition explicitly provides payment of tuition fees at either the Home or international rate, and the university provides a dedicated entry route for applicants normally resident in Ethiopia.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "eligibility.ethiopian",
+        "claim": "The university's Ethiopia entry page explicitly describes postgraduate entry requirements for applicants normally resident in Ethiopia; eligibility is conditional on meeting the stated Master's grade threshold.",
+        "url": "https://www.st-andrews.ac.uk/subjects/entry/ethiopia/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "tuition",
+        "claim": "The scholarship pays tuition fees whether Home or international.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher",
+        "quote": "payment of tuition fees, whether home or international"
+      },
+      {
+        "field": "stipend",
+        "claim": "The successful candidates receive an annual stipend currently £20,467.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "duration",
+        "claim": "Scholarships provide funding for 3.5 years (pro-rata).",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "deadline",
+        "claim": "The closing date for applications is 24 February 2027 at 5pm UK time.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "entry",
+        "claim": "Applicants normally resident in Ethiopia are expected to hold a Master's degree from an accredited institution with an overall mark of B+ or GPA 3.5.",
+        "url": "https://www.st-andrews.ac.uk/subjects/entry/ethiopia/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "english",
+        "claim": "The School of Geography and Sustainable Development uses English language Profile 6-D (Direct entry) for postgraduate research programmes.",
+        "url": "https://www.st-andrews.ac.uk/subjects/entry/language-requirements/postgraduate/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "separateApplication",
+        "claim": "Applicants submit through the central research-programmes application system and indicate SGSD Scholarship Competitions 2026-2027 in the funding section.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      },
+      {
+        "field": "supervisorContact",
+        "claim": "Applicants must secure the support of a supervisor within SGSD, who must be named on a student-led proposal.",
+        "url": "https://www.st-andrews.ac.uk/geography-sustainable-development/prospective/pgr/phd-scholarship-competitions/",
+        "sourceType": "official",
+        "retrieved": "2026-12-12T10:45:00+03:00",
+        "addedBy": "researcher"
+      }
+    ],
+    "verificationNotes": "Funding duration, stipend, full international tuition coverage, deadline and the Ethiopia-specific postgraduate entry threshold are supported by official university pages. The opportunity remains a review-queue item until Mahlet's grade is checked and an SGSD supervisor confirms fit and support. The scholarship excludes visa/IHS and relocation costs.",
+    "confidence": "medium"
   }
 ]

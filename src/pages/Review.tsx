@@ -13,7 +13,7 @@ export default function Review() {
   return (
     <>
       <PageHeader eyebrow="Needs confirmation" title="Review queue">
-        Possible fully funded opportunities that are <strong>not confirmed</strong>. Each card lists the facts still missing. Open one and use its verification checklist: once every gate fact is confirmed from an official page, it moves to the verified results by itself.
+        Possible fully funded opportunities that are <strong>not confirmed</strong>. Each card lists the facts still missing. Open one and use its verification checklist: once every funding and nationality fact has official evidence and you confirm that you meet the academic entry requirements, it moves to verified results.
       </PageHeader>
 
       <div className="mb-6">
